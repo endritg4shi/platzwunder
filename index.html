@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PlatzWunder – Bis zu 80 % mehr Platz im Kleiderschrank</title>
+  <meta name="description" content="PlatzWunder 3D Vakuum-Aufbewahrungsbeutel: No-Pump Roll-System, luftdicht und wiederverwendbar. Moderne Schranklösungen für Deutschland und DACH. Preise inkl. 19 % MwSt.">
+  <meta name="theme-color" content="#1F3D32">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231F3D32'/%3E%3Cpath d='M18 22h28v24H18z' fill='none' stroke='%23F6F1E8' stroke-width='3'/%3E%3Cpath d='M32 22v24M18 34h28' stroke='%23C4A574' stroke-width='2.5'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --cream: #F6F1E8;
+      --warm: #FBF8F3;
+      --paper: #FFFCF8;
+      --forest: #1F3D32;
+      --forest-deep: #14291F;
+      --sage: #5E7F6E;
+      --sage-soft: #DCE8E0;
+      --moss: #3F6B56;
+      --ink: #1C241F;
+      --muted: #5A655E;
+      --line: #E3D9CB;
+      --gold: #B8956A;
+      --gold-soft: #F0E4D2;
+      --danger: #8A3B32;
+      --shadow: 0 18px 50px rgba(31, 61, 50, 0.10);
+      --radius: 22px;
+      --max: 1120px;
+      --font: "Avenir Next", "Segoe UI", "Helvetica Neue", system-ui, sans-serif;
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    body {
+      margin: 0;
+      font-family: var(--font);
+      color: var(--ink);
+      background:
+        radial-gradient(1200px 500px at 10% -10%, #fff8ee 0%, transparent 55%),
+        radial-gradient(900px 420px at 100% 0%, #e7efe8 0%, transparent 50%),
+        var(--cream);
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+    img, svg { max-width: 100%; display: block; }
+    a { color: var(--forest); }
+    button, input, textarea, select { font: inherit; }
+    :focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    .skip {
+      position: absolute;
+      left: 12px;
+      top: -48px;
+      background: var(--forest);
+      color: #fff;
+      padding: 10px 14px;
+      border-radius: 10px;
+      z-index: 80;
+    }
+    .skip:focus { top: 12px; }
+
+    .wrap { width: min(var(--max), calc(100% - 32px)); margin-inline: auto; }
+
+    header.site {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(16px);
+      background: rgba(246, 241, 232, 0.86);
+      border-bottom: 1px solid rgba(227, 217, 203, 0.8);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 72px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--forest-deep);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      font-size: 1.15rem;
+    }
+    .brand svg { width: 36px; height: 36px; }
+    .nav-links {
+      display: none;
+      gap: 22px;
+      align-items: center;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .nav-links a:hover { color: var(--forest); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 0;
+      border-radius: 999px;
+      padding: 12px 18px;
+      text-decoration: none;
+      cursor: pointer;
+      font-weight: 650;
+      letter-spacing: -0.01em;
+      transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: var(--forest);
+      color: #F8F4EC;
+      box-shadow: 0 10px 24px rgba(31, 61, 50, 0.18);
+    }
+    .btn-primary:hover { background: var(--forest-deep); }
+    .btn-ghost {
+      background: transparent;
+      color: var(--forest);
+      border: 1px solid var(--line);
+    }
+    .btn-gold {
+      background: var(--gold-soft);
+      color: var(--forest-deep);
+    }
+    .nav .btn { padding: 10px 14px; font-size: 0.92rem; }
+
+    .hero {
+      padding: 36px 0 28px;
+    }
+    .hero-grid {
+      display: grid;
+      gap: 28px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--sage-soft);
+      color: var(--forest);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 0.82rem;
+      font-weight: 650;
+      letter-spacing: 0.02em;
+    }
+    h1, h2, h3 { font-family: var(--serif); letter-spacing: -0.03em; line-height: 1.15; margin: 0; }
+    h1 { font-size: clamp(2.05rem, 7vw, 3.7rem); margin: 16px 0 14px; color: var(--forest-deep); }
+    .lead { font-size: 1.08rem; color: var(--muted); max-width: 38rem; margin: 0 0 22px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    .hero-meta span {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 6px 10px;
+    }
+    .hero-art {
+      background: linear-gradient(180deg, #fffdf9, #efe6d8);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 18px;
+      box-shadow: var(--shadow);
+    }
+    .hero-art svg { width: 100%; height: auto; }
+
+    .trust {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      padding: 8px 0 36px;
+    }
+    .trust article {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 14px;
+    }
+    .trust svg { width: 28px; height: 28px; margin-bottom: 8px; }
+    .trust strong { display: block; font-size: 0.95rem; }
+    .trust span { color: var(--muted); font-size: 0.86rem; }
+
+    section { padding: 28px 0; }
+    .section-head { margin-bottom: 22px; max-width: 40rem; }
+    .section-head h2 { font-size: clamp(1.7rem, 4vw, 2.4rem); color: var(--forest-deep); margin-bottom: 8px; }
+    .section-head p { margin: 0; color: var(--muted); }
+
+    .product-grid, .steps, .ship-grid, .faq-grid {
+      display: grid;
+      gap: 14px;
+    }
+    .card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+    .product-visual {
+      background: linear-gradient(160deg, #f4efe6, #e4eee7);
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      padding: 18px;
+      min-height: 240px;
+      display: grid;
+      place-items: center;
+    }
+    .feature-list { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 10px; }
+    .feature-list li {
+      display: grid;
+      grid-template-columns: 28px 1fr;
+      gap: 10px;
+      align-items: start;
+    }
+    .dot {
+      width: 28px; height: 28px; border-radius: 50%;
+      background: var(--sage-soft); color: var(--forest);
+      display: grid; place-items: center; font-size: 0.85rem; font-weight: 700;
+    }
+
+    .steps { counter-reset: step; }
+    .steps article { position: relative; padding-top: 8px; }
+    .steps .num {
+      width: 36px; height: 36px; border-radius: 50%;
+      background: var(--forest); color: #fff;
+      display: grid; place-items: center; font-weight: 700; margin-bottom: 10px;
+    }
+
+    .sizes {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .size {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: var(--warm);
+      border: 1px solid var(--line);
+    }
+
+    .pricing { padding-bottom: 12px; }
+    .price-grid { display: grid; gap: 14px; }
+    .price-card {
+      background: var(--paper);
+      border: 1.5px solid var(--line);
+      border-radius: 24px;
+      padding: 20px;
+      display: grid;
+      grid-template-rows: 28px auto auto auto 1fr auto;
+      gap: 10px;
+      cursor: pointer;
+      text-align: left;
+      width: 100%;
+      color: inherit;
+      min-height: 100%;
+    }
+    .price-card[aria-pressed="true"] {
+      border-color: var(--forest);
+      background: #f4faf6;
+      box-shadow: 0 0 0 4px rgba(31, 61, 50, 0.12), var(--shadow);
+    }
+    .price-card .pick {
+      justify-self: start;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--sage);
+    }
+    .price-card[aria-pressed="true"] .pick { color: var(--forest); }
+    .price-card.best {
+      background: linear-gradient(180deg, #f7fbf8, #fff);
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      width: fit-content;
+      height: 28px;
+      background: var(--forest);
+      color: #f7f3ea;
+      border-radius: 999px;
+      padding: 0 10px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .badge.soft { background: var(--gold-soft); color: var(--forest-deep); }
+    .price {
+      font-family: var(--serif);
+      font-size: 2.1rem;
+      color: var(--forest-deep);
+    }
+    .price small { font-family: var(--font); font-size: 0.85rem; color: var(--muted); font-weight: 500; }
+    .vat { color: var(--muted); font-size: 0.88rem; margin: 0; }
+    .set-contents { margin: 0; padding-left: 18px; color: var(--muted); }
+    .selected-note {
+      margin: 16px 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .ship-grid article h3 { font-size: 1.2rem; margin-bottom: 8px; color: var(--forest-deep); }
+    .ship-grid article p { margin: 0; color: var(--muted); }
+    .contact-mail { font-weight: 700; }
+
+    details.faq {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 14px 16px;
+    }
+    details.faq summary { cursor: pointer; font-weight: 650; }
+    details.faq p { color: var(--muted); margin: 10px 0 0; }
+
+    footer.site {
+      margin-top: 28px;
+      background: var(--forest-deep);
+      color: #e8efe9;
+      padding: 36px 0 28px;
+    }
+    footer a { color: #f0e4d2; }
+    .footer-grid { display: grid; gap: 18px; }
+    .legal-links { display: flex; flex-wrap: wrap; gap: 10px 16px; }
+    .legal-links button {
+      background: none;
+      border: 0;
+      color: #f0e4d2;
+      padding: 0;
+      cursor: pointer;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .fine { color: #b7c6bc; font-size: 0.88rem; }
+
+    dialog {
+      border: 0;
+      border-radius: 24px;
+      padding: 0;
+      width: min(560px, calc(100% - 24px));
+      background: var(--paper);
+      color: var(--ink);
+      box-shadow: var(--shadow);
+    }
+    dialog::backdrop { background: rgba(20, 41, 31, 0.48); }
+    .dialog-body { padding: 22px; }
+    .dialog-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: start;
+      margin-bottom: 12px;
+    }
+    .dialog-head h2 { font-size: 1.5rem; }
+    .icon-close {
+      width: 40px; height: 40px; border-radius: 50%;
+      border: 1px solid var(--line); background: var(--warm); cursor: pointer;
+    }
+    .field { display: grid; gap: 6px; margin-bottom: 12px; }
+    .field label { font-weight: 650; font-size: 0.92rem; }
+    .field input, .field textarea, .field select {
+      width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 11px 12px;
+      background: #fff;
+    }
+    .hint { color: var(--muted); font-size: 0.88rem; margin: 0 0 14px; }
+    .legal-copy { max-height: min(68vh, 640px); overflow: auto; color: var(--muted); }
+    .legal-copy h3 { font-family: var(--font); font-size: 1rem; color: var(--ink); margin: 16px 0 6px; }
+    .legal-copy p, .legal-copy li { font-size: 0.95rem; }
+    .check { display: flex; gap: 8px; align-items: start; font-size: 0.9rem; color: var(--muted); margin-bottom: 14px; }
+    .error { color: var(--danger); font-size: 0.88rem; min-height: 1.2em; margin: 0 0 8px; }
+    .success {
+      display: none;
+      background: var(--sage-soft);
+      color: var(--forest-deep);
+      border-radius: 14px;
+      padding: 12px 14px;
+      margin: 0 0 12px;
+      font-size: 0.92rem;
+    }
+    .success.show { display: block; }
+
+    .mobile-cta {
+      position: sticky;
+      bottom: 0;
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+      background: #F6F1E8;
+      border-top: 1px solid var(--line);
+      display: flex;
+      gap: 10px;
+      z-index: 30;
+    }
+    .mobile-cta .btn { flex: 1; }
+
+    @media (min-width: 760px) {
+      .nav-links { display: flex; }
+      .hero { padding: 56px 0 36px; }
+      .hero-grid { grid-template-columns: 1.05fr 0.95fr; gap: 40px; }
+      .trust { grid-template-columns: repeat(4, 1fr); }
+      .product-grid { grid-template-columns: 0.9fr 1.1fr; align-items: stretch; }
+      .steps { grid-template-columns: repeat(4, 1fr); }
+      .sizes { grid-template-columns: repeat(3, 1fr); }
+      .price-grid { grid-template-columns: repeat(3, 1fr); align-items: stretch; }
+      .ship-grid { grid-template-columns: repeat(3, 1fr); }
+      .faq-grid { grid-template-columns: 1fr 1fr; }
+      .footer-grid { grid-template-columns: 1.4fr 1fr; }
+      .mobile-cta { display: none; }
+      .wrap { width: min(var(--max), calc(100% - 48px)); }
+    }
+    @media (max-width: 759px) {
+      .nav .btn { display: none; }
+      body { padding-bottom: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+  <header class="site">
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="PlatzWunder Startseite">
+        <svg viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#1F3D32"/>
+          <path d="M18 20h28v26H18z" fill="none" stroke="#F6F1E8" stroke-width="3"/>
+          <path d="M32 20v26M18 33h28" stroke="#C4A574" stroke-width="2.4"/>
+        </svg>
+        PlatzWunder
+      </a>
+      <nav class="nav-links" aria-label="Hauptnavigation">
+        <a href="#produkt">Produkt</a>
+        <a href="#sets">Sets &amp; Preise</a>
+        <a href="#versand">Versand &amp; Rückgabe</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <button class="btn btn-primary" type="button" data-open-inquiry>Jetzt anfragen</button>
+    </div>
+  </header>
+
+  <main id="inhalt">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Moderne Aufbewahrung · Deutschland &amp; DACH</p>
+          <h1>Bis zu 80&nbsp;% mehr Platz im Kleiderschrank – ganz ohne Pumpe.</h1>
+          <p class="lead">PlatzWunder 3D Vakuum-Aufbewahrungsbeutel mit No-Pump Roll-System: luftdicht, staub- und feuchtigkeitsgeschützt und wiederverwendbar für Winterjacken, Bettwäsche und Pullover.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#sets">Sets &amp; Preise ansehen</a>
+            <button class="btn btn-ghost" type="button" data-open-inquiry>Jetzt anfragen / Vorbestellen</button>
+          </div>
+          <div class="hero-meta">
+            <span>Preise inkl. 19&nbsp;% MwSt.</span>
+            <span>Versand DE/EU in 2–5 Werktagen</span>
+            <span>14 Tage Widerrufsrecht</span>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 520 420" role="img">
+            <title>Illustration eines aufgeräumten Kleiderschranks mit PlatzWunder Beuteln</title>
+            <rect x="28" y="24" width="464" height="372" rx="28" fill="#F7F1E6"/>
+            <rect x="58" y="52" width="404" height="316" rx="18" fill="#EFE6D6" stroke="#D9CBB6" stroke-width="3"/>
+            <rect x="78" y="72" width="170" height="276" rx="12" fill="#FBF8F3" stroke="#CDBFAE" stroke-width="2"/>
+            <rect x="272" y="72" width="170" height="276" rx="12" fill="#FBF8F3" stroke="#CDBFAE" stroke-width="2"/>
+            <path d="M248 72v276" stroke="#CDBFAE" stroke-width="3"/>
+            <rect x="96" y="92" width="134" height="18" rx="6" fill="#D7E4DB"/>
+            <rect x="96" y="122" width="134" height="54" rx="10" fill="#5E7F6E"/>
+            <rect x="104" y="132" width="118" height="10" rx="5" fill="#DCE8E0"/>
+            <rect x="96" y="188" width="134" height="54" rx="10" fill="#3F6B56"/>
+            <rect x="104" y="198" width="118" height="10" rx="5" fill="#DCE8E0"/>
+            <rect x="96" y="254" width="134" height="54" rx="10" fill="#1F3D32"/>
+            <rect x="104" y="264" width="118" height="10" rx="5" fill="#C4A574"/>
+            <path d="M292 108c18-22 48-22 66 0" fill="none" stroke="#B8956A" stroke-width="4"/>
+            <path d="M308 108v28h34v-28" fill="#E7D3B4"/>
+            <rect x="292" y="156" width="130" height="70" rx="12" fill="#D7E4DB" stroke="#5E7F6E" stroke-width="2"/>
+            <path d="M304 176h106M304 196h78" stroke="#5E7F6E" stroke-width="3" stroke-linecap="round"/>
+            <rect x="292" y="240" width="130" height="70" rx="12" fill="#F0E4D2" stroke="#B8956A" stroke-width="2"/>
+            <path d="M304 260h106M304 280h78" stroke="#B8956A" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="163" cy="78" r="5" fill="#B8956A"/>
+            <circle cx="357" cy="78" r="5" fill="#B8956A"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap trust" aria-label="Produktvorteile">
+      <article>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#DCE8E0"/><path d="M9 17h14M16 10v14" stroke="#1F3D32" stroke-width="2" stroke-linecap="round"/><path d="M11 12l10 10" stroke="#B8956A" stroke-width="2"/></svg>
+        <strong>Ohne Pumpe</strong>
+        <span>Luft einfach herausrollen</span>
+      </article>
+      <article>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#DCE8E0"/><rect x="9" y="10" width="14" height="13" rx="3" fill="none" stroke="#1F3D32" stroke-width="2"/><path d="M12 16h8" stroke="#1F3D32" stroke-width="2"/></svg>
+        <strong>Luftdicht</strong>
+        <span>Schutz vor Staub und Feuchte</span>
+      </article>
+      <article>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#DCE8E0"/><path d="M11 20c0-5 10-5 10 0" fill="none" stroke="#1F3D32" stroke-width="2"/><path d="M16 9v6" stroke="#1F3D32" stroke-width="2"/><path d="M13 12l3-3 3 3" fill="none" stroke="#1F3D32" stroke-width="2"/></svg>
+        <strong>Wiederverwendbar</strong>
+        <span>Für Saisonwechsel gedacht</span>
+      </article>
+      <article>
+        <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#DCE8E0"/><path d="M8 20h16M10 16h12M12 12h8" stroke="#1F3D32" stroke-width="2" stroke-linecap="round"/></svg>
+        <strong>Mehr Stauraum</strong>
+        <span>Bis zu 80&nbsp;% Volumenersparnis</span>
+      </article>
+    </div>
+
+    <section id="produkt">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>PlatzWunder 3D Vakuum-Aufbewahrungsbeutel</h2>
+          <p>Das No-Pump Roll-System verdichtet Textilien ohne Strom, ohne Adapter und ohne lautes Absaugen. Ideal für den saisonalen Wechsel in deutschen Haushalten.</p>
+        </div>
+        <div class="product-grid">
+          <div class="product-visual" aria-hidden="true">
+            <svg viewBox="0 0 360 280">
+              <rect x="40" y="36" width="280" height="200" rx="24" fill="#fff" stroke="#D9CBB6" stroke-width="3"/>
+              <rect x="62" y="58" width="236" height="156" rx="16" fill="#E7F0EA" stroke="#5E7F6E" stroke-width="2"/>
+              <path d="M78 86h204M78 118h160M78 150h188" stroke="#3F6B56" stroke-width="8" stroke-linecap="round" opacity="0.35"/>
+              <rect x="128" y="168" width="104" height="28" rx="14" fill="#1F3D32"/>
+              <circle cx="180" cy="182" r="7" fill="#C4A574"/>
+              <text x="180" y="252" text-anchor="middle" fill="#1F3D32" font-size="16" font-family="Georgia, serif">Rollen · Schließen · Verstauen</text>
+            </svg>
+          </div>
+          <div class="card">
+            <h3>Für Winterjacken, Bettwäsche und Pullover</h3>
+            <p class="vat">Die 3D-Form gibt dicken Textilien Halt. Nach dem Einrollen entweicht die Luft über das Ventil, der Beutel bleibt flach und stapelbar.</p>
+            <ul class="feature-list">
+              <li><span class="dot">1</span><span><strong>No-Pump Roll-System:</strong> einfach zusammenrollen, fertig. Keine Pumpe, kein Stromanschluss.</span></li>
+              <li><span class="dot">2</span><span><strong>Luftdicht verschlossen:</strong> Ventil und Dichtkante halten die Luft draußen.</span></li>
+              <li><span class="dot">3</span><span><strong>Staub- und feuchtigkeitsgeschützt:</strong> geeignet für Keller, Dachboden und Schrank.</span></li>
+              <li><span class="dot">4</span><span><strong>Wiederverwendbar:</strong> nach dem Öffnen erneut befüllen und einrollen.</span></li>
+            </ul>
+            <div class="sizes">
+              <div class="size"><strong>M</strong><span>50 × 70 cm</span></div>
+              <div class="size"><strong>L</strong><span>60 × 80 cm</span></div>
+              <div class="size"><strong>XL</strong><span>80 × 100 cm</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head">
+          <h2>In vier Schritten zum freien Fach</h2>
+          <p>Das Roll-System ist bewusst einfach gehalten – auch ohne Anleitung auf dem Küchentisch verständlich.</p>
+        </div>
+        <div class="steps">
+          <article class="card"><div class="num">1</div><h3>Einlegen</h3><p class="vat">Jacken, Bettwäsche oder Pullover flach in den Beutel legen.</p></article>
+          <article class="card"><div class="num">2</div><h3>Rollen</h3><p class="vat">Vom geschlossenen Ende her fest einrollen und die Luft herausdrücken.</p></article>
+          <article class="card"><div class="num">3</div><h3>Schließen</h3><p class="vat">Ventil und Dichtkante sorgfältig verschließen.</p></article>
+          <article class="card"><div class="num">4</div><h3>Verstauen</h3><p class="vat">Flach stapeln und den gewonnenen Platz im Schrank nutzen.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing" id="sets">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Transparente Sets, faire Preise</h2>
+          <p>Alle Preise verstehen sich inklusive 19&nbsp;% MwSt. Wählen Sie ein Set und senden Sie eine unverbindliche Anfrage oder Vorbestellung per E-Mail.</p>
+        </div>
+        <div class="price-grid" role="group" aria-label="Set-Auswahl">
+          <button class="price-card" type="button" data-set="starter" aria-pressed="false">
+            <span class="badge soft">Starter</span>
+            <h3>6er-Set</h3>
+            <p class="price">29,90&nbsp;€ <small>inkl. MwSt.</small></p>
+            <p class="vat">2× M 50×70 cm · 2× L 60×80 cm · 2× XL 80×100 cm</p>
+            <ul class="set-contents">
+              <li>Ideal zum Ausprobieren</li>
+              <li>Versandkosten werden in der Anfrage bestätigt</li>
+            </ul>
+            <span class="pick">Set auswählen</span>
+          </button>
+          <button class="price-card best" type="button" data-set="bestseller" aria-pressed="true">
+            <span class="badge">Bestseller</span>
+            <h3>12er-Set</h3>
+            <p class="price">49,90&nbsp;€ <small>inkl. MwSt.</small></p>
+            <p class="vat">4× M · 4× L · 4× XL</p>
+            <ul class="set-contents">
+              <li>Ausgewogene Größenmischung</li>
+              <li>Kostenloser Versand in DE</li>
+            </ul>
+            <span class="pick">Ausgewählt</span>
+          </button>
+          <button class="price-card" type="button" data-set="familie" aria-pressed="false">
+            <span class="badge soft">Familien-Set</span>
+            <h3>18er-Set</h3>
+            <p class="price">69,90&nbsp;€ <small>inkl. MwSt.</small></p>
+            <p class="vat">6× M · 6× L · 6× XL</p>
+            <ul class="set-contents">
+              <li>Für Haushalt und Saisonwechsel</li>
+              <li>Kostenloser Versand in DE</li>
+            </ul>
+            <span class="pick">Set auswählen</span>
+          </button>
+        </div>
+        <p class="selected-note" id="selected-note">Ausgewählt: 12er-Set (Bestseller) – 49,90&nbsp;€ inkl. 19&nbsp;% MwSt., kostenloser Versand in DE.</p>
+        <div class="hero-actions" style="margin-top:16px">
+          <button class="btn btn-primary" type="button" data-open-inquiry>Jetzt anfragen / Vorbestellen</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="versand">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Versand, Rückgabe und Kundenservice</h2>
+          <p>Klare Angaben zu Lieferung und Widerruf – damit Sie vor der Anfrage wissen, woran Sie sind.</p>
+        </div>
+        <div class="ship-grid">
+          <article class="card">
+            <h3>Versand</h3>
+            <p>Versand innerhalb Deutschlands und der EU in 2–5 Werktagen. Beim 12er-Set und 18er-Set ist der Versand innerhalb Deutschlands kostenlos. Weitere Versandkosten nennen wir Ihnen in der Auftragsbestätigung.</p>
+          </article>
+          <article class="card">
+            <h3>14 Tage Widerruf</h3>
+            <p>Verbraucherinnen und Verbraucher haben ein gesetzliches Widerrufsrecht von 14 Tagen. Die vollständige Widerrufsbelehrung finden Sie im Fußbereich dieser Seite.</p>
+          </article>
+          <article class="card">
+            <h3>Kundenservice</h3>
+            <p>Fragen zu Sets, Lieferung oder Rückgabe richten Sie bitte an <a class="contact-mail" href="mailto:egashi40@mail.grokbot.com">egashi40@mail.grokbot.com</a>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Häufige Fragen</h2>
+          <p>Kurze Antworten zu Anwendung, Bestellung und Rückgabe.</p>
+        </div>
+        <div class="faq-grid">
+          <details class="faq">
+            <summary>Brauche ich wirklich keine Pumpe?</summary>
+            <p>Nein. Beim No-Pump Roll-System rollen Sie den Beutel ein und drücken die Luft über das Ventil heraus.</p>
+          </details>
+          <details class="faq">
+            <summary>Wofür eignen sich die Beutel?</summary>
+            <p>Für Winterjacken, Bettwäsche, Pullover und ähnliche Textilien. Die drei Größen M, L und XL decken typische Haushaltsmengen ab.</p>
+          </details>
+          <details class="faq">
+            <summary>Wie bestelle ich?</summary>
+            <p>Wählen Sie ein Set und öffnen Sie „Jetzt anfragen / Vorbestellen“. Es öffnet sich Ihr E-Mail-Programm mit einer vorbereiteten Nachricht an den Kundenservice. Es gibt auf dieser Seite keine Kartenzahlung.</p>
+          </details>
+          <details class="faq">
+            <summary>Sind die Preise Endpreise?</summary>
+            <p>Ja. Alle angegebenen Set-Preise enthalten 19&nbsp;% MwSt. Versandkosten, soweit sie anfallen, werden vor Vertragsschluss mitgeteilt.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap footer-grid">
+      <div>
+        <strong>PlatzWunder</strong>
+        <p class="fine">Moderne Aufbewahrungs- und Schranklösungen für Deutschland &amp; DACH.<br>
+        Inhaber: Endrit Gashi · Deutschland<br>
+        E-Mail: <a href="mailto:egashi40@mail.grokbot.com">egashi40@mail.grokbot.com</a></p>
+      </div>
+      <div>
+        <p class="fine">Rechtliches</p>
+        <div class="legal-links">
+          <button type="button" data-legal="impressum">Impressum</button>
+          <button type="button" data-legal="datenschutz">Datenschutz</button>
+          <button type="button" data-legal="widerruf">Widerrufsbelehrung</button>
+          <button type="button" data-legal="agb">AGB</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-cta">
+    <a class="btn btn-ghost" href="#sets">Sets</a>
+    <button class="btn btn-primary" type="button" data-open-inquiry>Jetzt anfragen</button>
+  </div>
+
+  <dialog id="inquiry-dialog" aria-labelledby="inquiry-title">
+    <form class="dialog-body" id="inquiry-form" method="dialog" novalidate>
+      <div class="dialog-head">
+        <div>
+          <h2 id="inquiry-title">Jetzt anfragen / Vorbestellen</h2>
+          <p class="hint">Keine Kartenzahlung auf dieser Seite. Ihre Anfrage öffnet eine E-Mail an den Kundenservice.</p>
+        </div>
+        <button class="icon-close" type="button" data-close-dialog aria-label="Schließen">×</button>
+      </div>
+      <div class="field">
+        <label for="set-select">Gewünschtes Set</label>
+        <select id="set-select" name="set">
+          <option value="starter">6er-Set (Starter) – 29,90 €</option>
+          <option value="bestseller" selected>12er-Set (Bestseller) – 49,90 €</option>
+          <option value="familie">18er-Set (Familien-Set) – 69,90 €</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="inq-name">Name</label>
+        <input id="inq-name" name="name" autocomplete="name">
+      </div>
+      <div class="field">
+        <label for="inq-email">E-Mail</label>
+        <input id="inq-email" name="email" type="email" autocomplete="email">
+      </div>
+      <div class="field">
+        <label for="inq-note">Nachricht (optional)</label>
+        <textarea id="inq-note" name="note" rows="3" placeholder="z. B. Lieferadresse oder Fragen zum Set"></textarea>
+      </div>
+      <label class="check">
+        <input id="inq-privacy" type="checkbox">
+        <span>Ich habe die Datenschutzerklärung gelesen und bin mit der Bearbeitung meiner Anfrage per E-Mail einverstanden.</span>
+      </label>
+      <p class="hint"><button type="button" data-legal="datenschutz" style="background:none;border:0;padding:0;color:var(--forest);text-decoration:underline;cursor:pointer">Datenschutzerklärung öffnen</button></p>
+      <p class="error" id="inquiry-error" role="alert"></p>
+      <p class="success" id="inquiry-success" role="status"></p>
+      <button class="btn btn-primary" type="submit" style="width:100%">Anfrage per E-Mail senden</button>
+      <p class="hint" style="margin-top:10px">Falls sich kein E-Mail-Programm öffnet, schreiben Sie direkt an <a href="mailto:egashi40@mail.grokbot.com">egashi40@mail.grokbot.com</a>.</p>
+    </form>
+  </dialog>
+
+  <dialog id="legal-dialog" aria-labelledby="legal-title">
+    <div class="dialog-body">
+      <div class="dialog-head">
+        <h2 id="legal-title">Rechtliches</h2>
+        <button class="icon-close" type="button" data-close-dialog aria-label="Schließen">×</button>
+      </div>
+      <div class="legal-copy" id="legal-copy"></div>
+    </div>
+  </dialog>
+
+  <template id="tpl-impressum">
+    <p>Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG)</p>
+    <p>
+      PlatzWunder<br>
+      Inhaber: Endrit Gashi<br>
+      Deutschland<br>
+      E-Mail: <a href="mailto:egashi40@mail.grokbot.com">egashi40@mail.grokbot.com</a>
+    </p>
+    <h3>Kontakt</h3>
+    <p>Kundenservice und rechtliche Anfragen: <a href="mailto:egashi40@mail.grokbot.com">egashi40@mail.grokbot.com</a></p>
+    <h3>Verantwortlich für den Inhalt</h3>
+    <p>Endrit Gashi, Deutschland</p>
+    <h3>Hinweis</h3>
+    <p>Diese Website dient der Information und der unverbindlichen Anfrage bzw. Vorbestellung. Ein Vertrag kommt erst mit unserer ausdrücklichen Auftragsbestätigung per E-Mail zustande.</p>
+  </template>
+
+  <template id="tpl-datenschutz">
+    <p>Verantwortlicher: PlatzWunder · Inhaber: Endrit Gashi · Deutschland · E-Mail: <a href="mailto:egashi40@mail.grokbot.com">egashi40@mail.grokbot.com</a></p>
+    <h3>1. Überblick</h3>
+    <p>Wir verarbeiten personenbezogene Daten nur, soweit dies für den Betrieb dieser Website und die Bearbeitung Ihrer Anfrage erforderlich ist. Es werden keine Analyse- oder Werbe-Cookies gesetzt.</p>
+    <h3>2. Hosting</h3>
+    <p>Diese Website wird über GitHub Pages bereitgestellt. Beim Aufruf können technisch notwendige Server-Logdaten (z.&nbsp;B. IP-Adresse, Zeitpunkt, aufgerufene Seite, User-Agent) durch den Hostinganbieter verarbeitet werden. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einem sicheren, funktionsfähigen Angebot).</p>
+    <h3>3. Kontakt per E-Mail</h3>
+    <p>Wenn Sie uns per E-Mail oder über das Anfrageformular kontaktieren, verarbeiten wir die von Ihnen mitgeteilten Daten (Name, E-Mail-Adresse, gewähltes Set, Nachrichteninhalt) zur Bearbeitung der Anfrage. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (vorvertragliche Maßnahmen) bzw. Art. 6 Abs. 1 lit. f DSGVO. Das Formular öffnet Ihr lokales E-Mail-Programm; die Nachricht wird erst versendet, wenn Sie sie dort absenden.</p>
+    <h3>4. Speicherdauer</h3>
+    <p>Anfragedaten speichern wir, solange dies zur Bearbeitung und für gesetzliche Aufbewahrungspflichten erforderlich ist, anschließend werden sie gelöscht.</p>
+    <h3>5. Ihre Rechte</h3>
+    <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Außerdem besteht ein Beschwerderecht bei einer Datenschutzaufsichtsbehörde. Zur Ausübung Ihrer Rechte genügt eine E-Mail an <a href="mailto:egashi40@mail.grokbot.com">egashi40@mail.grokbot.com</a>.</p>
+    <h3>6. Pflicht zur Bereitstellung</h3>
+    <p>Ohne Name und E-Mail-Adresse können wir Ihre Anfrage nicht beantworten.</p>
+  </template>
+
+  <template id="tpl-widerruf">
+    <p>Verbraucher haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen.</p>
+    <p>Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag, an dem Sie oder ein von Ihnen benannter Dritter, der nicht der Beförderer ist, die Waren in Besitz genommen haben bzw. hat.</p>
+    <p>Um Ihr Widerrufsrecht auszuüben, müssen Sie uns</p>
+    <p>
+      PlatzWunder<br>
+      Inhaber: Endrit Gashi<br>
+      Deutschland<br>
+      E-Mail: <a href="mailto:egashi40@mail.grokbot.com">egashi40@mail.grokbot.com</a>
+    </p>
+    <p>mittels einer eindeutigen Erklärung (z.&nbsp;B. per E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das beigefügte Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist.</p>
+    <p>Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden.</p>
+    <h3>Folgen des Widerrufs</h3>
+    <p>Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, einschließlich der Lieferkosten (mit Ausnahme der zusätzlichen Kosten, die sich daraus ergeben, dass Sie eine andere Art der Lieferung als die von uns angebotene, günstigste Standardlieferung gewählt haben), unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag zurückzuzahlen, an dem die Mitteilung über Ihren Widerruf dieses Vertrags bei uns eingegangen ist. Für diese Rückzahlung verwenden wir dasselbe Zahlungsmittel, das Sie bei der ursprünglichen Transaktion eingesetzt haben, es sei denn, mit Ihnen wurde ausdrücklich etwas anderes vereinbart; in keinem Fall werden Ihnen wegen dieser Rückzahlung Entgelte berechnet.</p>
+    <p>Wir können die Rückzahlung verweigern, bis wir die Waren wieder zurückerhalten haben oder bis Sie den Nachweis erbracht haben, dass Sie die Waren zurückgesandt haben, je nachdem, welches der frühere Zeitpunkt ist.</p>
+    <p>Sie haben die Waren unverzüglich und in jedem Fall spätestens binnen vierzehn Tagen ab dem Tag, an dem Sie uns über den Widerruf dieses Vertrags unterrichten, an uns zurückzusenden oder zu übergeben. Die Frist ist gewahrt, wenn Sie die Waren vor Ablauf der Frist von vierzehn Tagen absenden. Die unmittelbaren Kosten der Rücksendung tragen Sie, sofern in der Auftragsbestätigung nichts anderes vereinbart wurde. Die Rücksendeadresse teilen wir Ihnen mit der Auftragsbestätigung bzw. auf Anfrage per E-Mail mit.</p>
+    <p>Sie müssen für einen etwaigen Wertverlust der Waren nur aufkommen, wenn dieser Wertverlust auf einen zur Prüfung der Beschaffenheit, Eigenschaften und Funktionsweise der Waren nicht notwendigen Umgang mit ihnen zurückzuführen ist.</p>
+    <h3>Muster-Widerrufsformular</h3>
+    <p>Wenn Sie den Vertrag widerrufen wollen, füllen Sie bitte dieses Formular aus und senden Sie es an <a href="mailto:egashi40@mail.grokbot.com">egashi40@mail.grokbot.com</a>.</p>
+    <p>
+      An PlatzWunder, Inhaber: Endrit Gashi, Deutschland, E-Mail: egashi40@mail.grokbot.com<br><br>
+      Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über den Kauf der folgenden Waren (*)<br>
+      Bestellt am (*) / erhalten am (*)<br>
+      Name des/der Verbraucher(s)<br>
+      Anschrift des/der Verbraucher(s)<br>
+      Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier)<br>
+      Datum<br>
+      (*) Unzutreffendes streichen.
+    </p>
+  </template>
+
+  <template id="tpl-agb">
+    <h3>1. Anbieter</h3>
+    <p>PlatzWunder · Inhaber: Endrit Gashi · Deutschland · E-Mail: <a href="mailto:egashi40@mail.grokbot.com">egashi40@mail.grokbot.com</a></p>
+    <h3>2. Geltungsbereich</h3>
+    <p>Diese AGB gelten für Anfragen, Vorbestellungen und Kaufverträge über PlatzWunder 3D Vakuum-Aufbewahrungsbeutel, die über diese Website angebahnt werden.</p>
+    <h3>3. Angebot und Vertragsschluss</h3>
+    <p>Die Darstellung der Sets auf dieser Website ist unverbindlich und stellt kein rechtlich bindendes Angebot dar. Mit dem Absenden einer Anfrage oder Vorbestellung per E-Mail geben Sie noch keine verbindliche Bestellung mit Zahlungspflicht ab. Ein Kaufvertrag kommt erst zustande, wenn wir Ihre Bestellung per E-Mail ausdrücklich bestätigen. Auf dieser Website findet keine Kartenzahlung statt.</p>
+    <h3>4. Preise und Zahlung</h3>
+    <p>Alle Set-Preise sind Endpreise und enthalten die gesetzliche Mehrwertsteuer von 19&nbsp;%:</p>
+    <ul>
+      <li>6er-Set (Starter): 29,90&nbsp;€</li>
+      <li>12er-Set (Bestseller): 49,90&nbsp;€</li>
+      <li>18er-Set (Familien-Set): 69,90&nbsp;€</li>
+    </ul>
+    <p>Die Zahlungsart wird in der Auftragsbestätigung mitgeteilt. Versandkosten, soweit sie anfallen, werden vor Vertragsschluss ausgewiesen.</p>
+    <h3>5. Lieferung</h3>
+    <p>Die Lieferung erfolgt innerhalb Deutschlands und der EU in der Regel innerhalb von 2–5 Werktagen nach Auftragsbestätigung und Zahlungseingang, sofern nichts anderes vereinbart ist. Beim 12er-Set und 18er-Set ist der Versand innerhalb Deutschlands kostenlos.</p>
+    <h3>6. Widerrufsrecht</h3>
+    <p>Verbrauchern steht ein gesetzliches Widerrufsrecht von 14 Tagen zu. Einzelheiten enthält die Widerrufsbelehrung.</p>
+    <h3>7. Gewährleistung</h3>
+    <p>Es gelten die gesetzlichen Mängelrechte.</p>
+    <h3>8. Kundenservice</h3>
+    <p>Fragen zu Bestellung, Lieferung und Rückgabe: <a href="mailto:egashi40@mail.grokbot.com">egashi40@mail.grokbot.com</a></p>
+    <h3>9. Schlussbestimmungen</h3>
+    <p>Es gilt das Recht der Bundesrepublik Deutschland unter Ausschluss des UN-Kaufrechts. Zwingende Verbraucherschutzvorschriften des Staates, in dem Sie Ihren gewöhnlichen Aufenthalt haben, bleiben unberührt.</p>
+  </template>
+
+  <script>
+    (function () {
+      var sets = {
+        starter: {
+          label: "6er-Set (Starter)",
+          price: "29,90 €",
+          detail: "2× M 50×70 cm, 2× L 60×80 cm, 2× XL 80×100 cm",
+          shipping: "Versandkosten werden in der Anfrage bestätigt"
+        },
+        bestseller: {
+          label: "12er-Set (Bestseller)",
+          price: "49,90 €",
+          detail: "4× M, 4× L, 4× XL",
+          shipping: "kostenloser Versand in DE"
+        },
+        familie: {
+          label: "18er-Set (Familien-Set)",
+          price: "69,90 €",
+          detail: "6× M, 6× L, 6× XL",
+          shipping: "kostenloser Versand in DE"
+        }
+      };
+
+      var selected = "bestseller";
+      var inquiry = document.getElementById("inquiry-dialog");
+      var legal = document.getElementById("legal-dialog");
+      var setSelect = document.getElementById("set-select");
+      var note = document.getElementById("selected-note");
+      var errorEl = document.getElementById("inquiry-error");
+      var successEl = document.getElementById("inquiry-success");
+
+      function updateSelection(id) {
+        selected = id;
+        document.querySelectorAll(".price-card").forEach(function (card) {
+          var on = card.getAttribute("data-set") === id;
+          card.setAttribute("aria-pressed", on ? "true" : "false");
+          var pick = card.querySelector(".pick");
+          if (pick) pick.textContent = on ? "Ausgewählt" : "Set auswählen";
+        });
+        setSelect.value = id;
+        var s = sets[id];
+        note.textContent = "Ausgewählt: " + s.label + " – " + s.price + " inkl. 19 % MwSt., " + s.shipping + ".";
+      }
+
+      document.querySelectorAll(".price-card").forEach(function (card) {
+        card.addEventListener("click", function () {
+          updateSelection(card.getAttribute("data-set"));
+        });
+      });
+
+      setSelect.addEventListener("change", function () {
+        updateSelection(setSelect.value);
+      });
+
+      function openInquiry() {
+        errorEl.textContent = "";
+        successEl.textContent = "";
+        successEl.classList.remove("show");
+        setSelect.value = selected;
+        if (typeof inquiry.showModal === "function") inquiry.showModal();
+      }
+
+      document.querySelectorAll("[data-open-inquiry]").forEach(function (btn) {
+        btn.addEventListener("click", openInquiry);
+      });
+
+      document.querySelectorAll("[data-close-dialog]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var dialog = btn.closest("dialog");
+          if (dialog) dialog.close();
+        });
+      });
+
+      var legalTitles = {
+        impressum: "Impressum",
+        datenschutz: "Datenschutz",
+        widerruf: "Widerrufsbelehrung",
+        agb: "AGB"
+      };
+
+      function openLegal(key) {
+        var tpl = document.getElementById("tpl-" + key);
+        if (!tpl) return;
+        document.getElementById("legal-title").textContent = legalTitles[key] || "Rechtliches";
+        document.getElementById("legal-copy").innerHTML = tpl.innerHTML;
+        if (typeof legal.showModal === "function") legal.showModal();
+      }
+
+      document.addEventListener("click", function (event) {
+        var trigger = event.target.closest("[data-legal]");
+        if (!trigger) return;
+        event.preventDefault();
+        openLegal(trigger.getAttribute("data-legal"));
+      });
+
+      document.getElementById("inquiry-form").addEventListener("submit", function (event) {
+        event.preventDefault();
+        var name = document.getElementById("inq-name").value.trim();
+        var email = document.getElementById("inq-email").value.trim();
+        var extra = document.getElementById("inq-note").value.trim();
+        var privacy = document.getElementById("inq-privacy").checked;
+        var setId = setSelect.value;
+        var s = sets[setId];
+
+        if (!name || !email || email.indexOf("@") === -1 || !privacy) {
+          successEl.classList.remove("show");
+          errorEl.textContent = "Bitte Name, eine gültige E-Mail-Adresse und die Datenschutz-Zustimmung angeben.";
+          return;
+        }
+
+        var subject = "PlatzWunder Anfrage: " + s.label;
+        var body = [
+          "Guten Tag,",
+          "",
+          "ich möchte folgendes Set anfragen / vorbestellen:",
+          s.label + " – " + s.price + " inkl. 19 % MwSt.",
+          "Inhalt: " + s.detail,
+          "Versand: " + s.shipping,
+          "",
+          "Name: " + name,
+          "E-Mail: " + email,
+          extra ? "Nachricht: " + extra : "Nachricht: —",
+          "",
+          "Mit freundlichen Grüßen",
+          name
+        ].join("\n");
+
+        errorEl.textContent = "";
+        successEl.textContent = "Ihr E-Mail-Programm sollte sich jetzt mit der Anfrage an egashi40@mail.grokbot.com öffnen. Bitte senden Sie die Nachricht dort ab.";
+        successEl.classList.add("show");
+
+        window.location.href = "mailto:egashi40@mail.grokbot.com?subject=" +
+          encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+      });
+    })();
+  </script>
+</body>
+</html>
