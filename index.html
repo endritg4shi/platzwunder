@@ -2,53 +2,61 @@
 <html lang="de">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PlatzWunder – Bis zu 80 % mehr Platz im Kleiderschrank</title>
-  <meta name="description" content="PlatzWunder 3D Vakuum-Aufbewahrungsbeutel: No-Pump Roll-System, luftdicht und wiederverwendbar. Moderne Schranklösungen für Deutschland und DACH. Preise inkl. 19 % MwSt.">
-  <meta name="theme-color" content="#1F3D32">
-  <meta name="color-scheme" content="light">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231F3D32'/%3E%3Cpath d='M18 22h28v24H18z' fill='none' stroke='%23F6F1E8' stroke-width='3'/%3E%3Cpath d='M32 22v24M18 34h28' stroke='%23C4A574' stroke-width='2.5'/%3E%3C/svg%3E">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>PlatzWunder – 3D-Vakuumbeutel ohne Pumpe</title>
+  <meta name="description" content="PlatzWunder No-Pump 3D Vakuum-Kompressionsbeutel: bis zu 80 % weniger Volumen, ohne Pumpe. Sets für Deutschland und DACH. Alle Preise inkl. 19 % MwSt.">
+  <meta name="theme-color" content="#07080B">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2307080B'/%3E%3Crect x='14' y='18' width='36' height='28' rx='6' fill='none' stroke='%23D6B882' stroke-width='2.4'/%3E%3Cpath d='M18 24h28' stroke='%23F2DFB6' stroke-width='2'/%3E%3Ccircle cx='32' cy='36' r='4' fill='none' stroke='%23D6B882' stroke-width='1.8'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --cream: #F6F1E8;
-      --warm: #FBF8F3;
-      --paper: #FFFCF8;
-      --forest: #1F3D32;
-      --forest-deep: #14291F;
-      --sage: #5E7F6E;
-      --sage-soft: #DCE8E0;
-      --moss: #3F6B56;
-      --ink: #1C241F;
-      --muted: #5A655E;
-      --line: #E3D9CB;
-      --gold: #B8956A;
-      --gold-soft: #F0E4D2;
-      --danger: #8A3B32;
-      --shadow: 0 18px 50px rgba(31, 61, 50, 0.10);
-      --radius: 22px;
-      --max: 1120px;
-      --font: "Avenir Next", "Segoe UI", "Helvetica Neue", system-ui, sans-serif;
-      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      --obsidian: #07080B;
+      --midnight: #0D1017;
+      --slate: #131722;
+      --slate-2: #1A2030;
+      --gold: #D6B882;
+      --gold-bright: #F2DFB6;
+      --ivory: #F7F5F0;
+      --muted: #B7B1A6;
+      --faint: #8A847A;
+      --line: rgba(214, 184, 130, 0.22);
+      --line-strong: rgba(214, 184, 130, 0.42);
+      --danger: #E0A39A;
+      --ok: #C9D7C4;
+      --shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
+      --radius: 24px;
+      --max: 1180px;
+      --serif: "Cormorant Garamond", "Palatino Linotype", Palatino, Georgia, serif;
+      --sans: "Plus Jakarta Sans", Inter, system-ui, sans-serif;
     }
 
     *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 92px;
+      background: var(--obsidian);
+    }
     body {
       margin: 0;
-      font-family: var(--font);
-      color: var(--ink);
+      font-family: var(--sans);
+      color: var(--ivory);
       background:
-        radial-gradient(1200px 500px at 10% -10%, #fff8ee 0%, transparent 55%),
-        radial-gradient(900px 420px at 100% 0%, #e7efe8 0%, transparent 50%),
-        var(--cream);
-      line-height: 1.55;
+        radial-gradient(900px 480px at 12% -8%, rgba(214, 184, 130, 0.10), transparent 55%),
+        radial-gradient(800px 420px at 100% 8%, rgba(90, 110, 150, 0.12), transparent 50%),
+        var(--obsidian);
+      line-height: 1.6;
       min-height: 100vh;
+      overflow-x: hidden;
     }
-    img, svg { max-width: 100%; display: block; }
-    a { color: var(--forest); }
-    button, input, textarea, select { font: inherit; }
+    img, svg, canvas { max-width: 100%; display: block; }
+    a { color: var(--gold-bright); }
+    button, input, textarea, select { font: inherit; color: inherit; }
     :focus-visible {
-      outline: 3px solid var(--gold);
+      outline: 2px solid var(--gold);
       outline-offset: 3px;
     }
 
@@ -56,11 +64,13 @@
       position: absolute;
       left: 12px;
       top: -48px;
-      background: var(--forest);
-      color: #fff;
+      background: var(--gold);
+      color: var(--obsidian);
       padding: 10px 14px;
       border-radius: 10px;
-      z-index: 80;
+      z-index: 90;
+      text-decoration: none;
+      font-weight: 650;
     }
     .skip:focus { top: 12px; }
 
@@ -69,28 +79,31 @@
     header.site {
       position: sticky;
       top: 0;
-      z-index: 40;
-      background: #F6F1E8;
-      border-bottom: 1px solid rgba(227, 217, 203, 0.8);
+      z-index: 50;
+      background: rgba(7, 8, 11, 0.72);
+      backdrop-filter: blur(18px) saturate(1.2);
+      -webkit-backdrop-filter: blur(18px) saturate(1.2);
+      border-bottom: 1px solid var(--line);
     }
     .nav {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 16px;
-      min-height: 72px;
+      min-height: 74px;
     }
     .brand {
       display: flex;
       align-items: center;
       gap: 10px;
       text-decoration: none;
-      color: var(--forest-deep);
-      font-weight: 700;
-      letter-spacing: -0.03em;
-      font-size: 1.15rem;
+      color: var(--ivory);
+      font-weight: 650;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.86rem;
     }
-    .brand svg { width: 36px; height: 36px; }
+    .brand svg { width: 34px; height: 34px; }
     .nav-links {
       display: none;
       gap: 22px;
@@ -99,152 +112,466 @@
     .nav-links a {
       text-decoration: none;
       color: var(--muted);
-      font-size: 0.95rem;
+      font-size: 0.9rem;
+      letter-spacing: 0.02em;
     }
-    .nav-links a:hover { color: var(--forest); }
+    .nav-links a:hover { color: var(--gold-bright); }
+
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
+      min-height: 46px;
       border: 0;
       border-radius: 999px;
-      padding: 12px 18px;
+      padding: 12px 20px;
       text-decoration: none;
       cursor: pointer;
       font-weight: 650;
-      letter-spacing: -0.01em;
-      transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+      letter-spacing: 0.01em;
+      transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
     }
     .btn:hover { transform: translateY(-1px); }
     .btn-primary {
-      background: var(--forest);
-      color: #F8F4EC;
-      box-shadow: 0 10px 24px rgba(31, 61, 50, 0.18);
+      background: linear-gradient(180deg, var(--gold-bright), var(--gold));
+      color: #1A140C;
+      box-shadow: 0 12px 30px rgba(214, 184, 130, 0.22);
     }
-    .btn-primary:hover { background: var(--forest-deep); }
+    .btn-primary:hover { box-shadow: 0 16px 36px rgba(214, 184, 130, 0.32); }
     .btn-ghost {
-      background: transparent;
-      color: var(--forest);
-      border: 1px solid var(--line);
+      background: rgba(247, 245, 240, 0.03);
+      color: var(--ivory);
+      border: 1px solid var(--line-strong);
     }
-    .btn-gold {
-      background: var(--gold-soft);
-      color: var(--forest-deep);
-    }
-    .nav .btn { padding: 10px 14px; font-size: 0.92rem; }
+    .nav .btn { padding: 10px 16px; min-height: 42px; font-size: 0.88rem; }
 
-    .hero {
-      padding: 36px 0 28px;
+    h1, h2, h3 { font-family: var(--serif); font-weight: 600; letter-spacing: -0.02em; line-height: 1.08; margin: 0; }
+    h1 { font-size: clamp(2.15rem, 8vw, 4.6rem); color: var(--ivory); }
+    h2 { font-size: clamp(2rem, 5vw, 3.1rem); }
+    h3 { font-size: 1.45rem; }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--gold);
+      font-size: 0.74rem;
+      font-weight: 650;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
     }
+    .lead { font-size: 1.05rem; color: var(--muted); max-width: 36rem; margin: 14px 0 20px; }
+
+    .hero { padding: 22px 0 18px; }
     .hero-grid {
       display: grid;
       gap: 28px;
       align-items: center;
     }
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--sage-soft);
-      color: var(--forest);
-      border-radius: 999px;
-      padding: 6px 12px;
-      font-size: 0.82rem;
-      font-weight: 650;
-      letter-spacing: 0.02em;
+    .hero-copy h1 { margin: 14px 0 0; }
+    .hero-copy h1 em {
+      font-style: italic;
+      color: var(--gold-bright);
+      font-weight: 500;
     }
-    h1, h2, h3 { font-family: var(--serif); letter-spacing: -0.03em; line-height: 1.15; margin: 0; }
-    h1 { font-size: clamp(2.05rem, 7vw, 3.7rem); margin: 16px 0 14px; color: var(--forest-deep); }
-    .lead { font-size: 1.08rem; color: var(--muted); max-width: 38rem; margin: 0 0 22px; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
     .hero-meta {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
       margin-top: 18px;
-      color: var(--muted);
-      font-size: 0.88rem;
     }
     .hero-meta span {
-      background: var(--paper);
       border: 1px solid var(--line);
+      background: rgba(19, 23, 34, 0.7);
       border-radius: 999px;
-      padding: 6px 10px;
+      padding: 7px 11px;
+      color: var(--muted);
+      font-size: 0.8rem;
     }
-    .hero-art {
-      background: linear-gradient(180deg, #fffdf9, #efe6d8);
+
+    .stage-shell {
+      position: relative;
+      background:
+        radial-gradient(circle at 50% 18%, rgba(242, 223, 182, 0.12), transparent 42%),
+        linear-gradient(180deg, rgba(26, 32, 48, 0.9), rgba(13, 16, 23, 0.96));
       border: 1px solid var(--line);
       border-radius: 28px;
-      padding: 18px;
       box-shadow: var(--shadow);
+      overflow: hidden;
+      min-height: 400px;
     }
-    .hero-art svg { width: 100%; height: auto; }
+    .stage-shell::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(115deg, transparent 30%, rgba(242, 223, 182, 0.06) 48%, transparent 62%);
+      pointer-events: none;
+    }
+    #hero-canvas {
+      width: 100%;
+      height: 360px;
+      touch-action: none;
+      cursor: grab;
+    }
+    #hero-canvas:active { cursor: grabbing; }
+    .css-fallback {
+      display: none;
+      height: 360px;
+      place-items: center;
+      perspective: 900px;
+    }
+    .stage-shell.is-fallback .css-fallback { display: grid; }
+    .stage-shell.is-fallback #hero-canvas { display: none; }
+    .css-bag {
+      width: 210px;
+      height: 250px;
+      transform-style: preserve-3d;
+      transform: rotateX(12deg) rotateY(-18deg);
+      position: relative;
+      transition: transform 0.4s ease, height 0.4s ease;
+    }
+    .css-bag .face {
+      position: absolute;
+      inset: 0;
+      border-radius: 22px;
+      border: 1px solid rgba(242, 223, 182, 0.35);
+      background: linear-gradient(160deg, rgba(247, 245, 240, 0.18), rgba(214, 184, 130, 0.08));
+      box-shadow: inset 0 0 40px rgba(242, 223, 182, 0.08);
+    }
+    .css-bag .zip {
+      position: absolute;
+      left: 16px; right: 16px; top: 18px;
+      height: 8px;
+      border-radius: 99px;
+      background: linear-gradient(90deg, #8d7040, var(--gold-bright), #8d7040);
+    }
+    .css-bag .valve {
+      position: absolute;
+      left: 50%; top: 58%;
+      width: 28px; height: 28px;
+      margin: -14px 0 0 -14px;
+      border-radius: 50%;
+      border: 2px solid var(--gold);
+      background: radial-gradient(circle, #2a2418, #0d1017);
+    }
+    .stage-hint {
+      position: absolute;
+      left: 16px;
+      top: 14px;
+      color: var(--faint);
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      pointer-events: none;
+    }
+    .compress-panel {
+      padding: 14px 16px 16px;
+      border-top: 1px solid var(--line);
+      background: rgba(7, 8, 11, 0.45);
+    }
+    .compress-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .compress-head strong {
+      font-size: 0.86rem;
+      letter-spacing: 0.04em;
+    }
+    .compress-toggle {
+      min-height: 40px;
+      padding: 8px 14px;
+      font-size: 0.82rem;
+    }
+    .slider-row {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      gap: 10px;
+      align-items: center;
+      color: var(--muted);
+      font-size: 0.78rem;
+    }
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 28px;
+      background: transparent;
+    }
+    input[type="range"]::-webkit-slider-runnable-track {
+      height: 4px;
+      border-radius: 99px;
+      background: linear-gradient(90deg, rgba(247,245,240,0.16), var(--gold));
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      width: 22px; height: 22px;
+      margin-top: -9px;
+      border-radius: 50%;
+      background: var(--gold-bright);
+      border: 2px solid #1A140C;
+      box-shadow: 0 0 0 4px rgba(214, 184, 130, 0.18);
+    }
+    input[type="range"]::-moz-range-track {
+      height: 4px;
+      border-radius: 99px;
+      background: linear-gradient(90deg, rgba(247,245,240,0.16), var(--gold));
+    }
+    input[type="range"]::-moz-range-thumb {
+      width: 22px; height: 22px;
+      border-radius: 50%;
+      background: var(--gold-bright);
+      border: 2px solid #1A140C;
+    }
+    .telemetry {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .telemetry article {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 10px 8px;
+      text-align: center;
+      background: rgba(19, 23, 34, 0.7);
+    }
+    .telemetry strong {
+      display: block;
+      font-family: var(--serif);
+      font-size: 1.25rem;
+      color: var(--gold-bright);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .telemetry span { color: var(--faint); font-size: 0.72rem; }
 
     .trust {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 10px;
-      padding: 8px 0 36px;
+      padding: 10px 0 28px;
     }
     .trust article {
-      background: var(--paper);
+      background: rgba(19, 23, 34, 0.72);
       border: 1px solid var(--line);
       border-radius: 18px;
-      padding: 14px;
+      padding: 16px;
     }
-    .trust svg { width: 28px; height: 28px; margin-bottom: 8px; }
-    .trust strong { display: block; font-size: 0.95rem; }
-    .trust span { color: var(--muted); font-size: 0.86rem; }
+    .trust strong { display: block; font-size: 0.95rem; margin-bottom: 4px; }
+    .trust span { color: var(--muted); font-size: 0.84rem; }
 
-    section { padding: 28px 0; }
-    .section-head { margin-bottom: 22px; max-width: 40rem; }
-    .section-head h2 { font-size: clamp(1.7rem, 4vw, 2.4rem); color: var(--forest-deep); margin-bottom: 8px; }
+    section { padding: 42px 0; }
+    .section-head { margin-bottom: 24px; max-width: 40rem; }
+    .section-head h2 { margin: 8px 0 10px; }
     .section-head p { margin: 0; color: var(--muted); }
 
-    .product-grid, .steps, .ship-grid, .faq-grid {
+    .reveal.pending {
+      opacity: 0;
+      transform: perspective(1000px) rotateX(8deg) translateY(28px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal.in {
+      opacity: 1;
+      transform: none;
+    }
+
+    .compare {
+      display: grid;
+      gap: 18px;
+    }
+    .compare-stage {
+      position: relative;
+      min-height: 320px;
+      border-radius: 28px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: var(--slate);
+      user-select: none;
+    }
+    .compare-pane {
+      position: absolute;
+      inset: 0;
+      padding: 22px;
+      display: grid;
+      align-content: end;
+    }
+    .compare-pane.after { background:
+      radial-gradient(circle at 70% 20%, rgba(214,184,130,0.12), transparent 40%),
+      linear-gradient(180deg, #171c29, #0d1017); }
+    .compare-pane.before {
+      background: linear-gradient(180deg, #1b1714, #100e0c);
+      clip-path: inset(0 50% 0 0);
+    }
+    .scene-label {
+      position: absolute;
+      top: 16px;
+      max-width: 44%;
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .before .scene-label { left: 16px; }
+    .after .scene-label { right: 16px; }
+    .wardrobe, .suitcase {
+      display: grid;
+      gap: 8px;
+    }
+    .wardrobe {
+      grid-template-columns: 1fr 1fr;
+      min-height: 210px;
+      padding: 10px;
+      border: 1px solid rgba(214,184,130,0.18);
+      border-radius: 18px;
+      background:
+        linear-gradient(180deg, rgba(255,255,255,0.03), transparent 30%),
+        rgba(8, 9, 12, 0.35);
+      box-shadow: inset 0 0 0 8px rgba(0,0,0,0.18);
+    }
+    .bay {
+      border: 1px solid rgba(247,245,240,0.08);
+      border-radius: 14px;
+      padding: 10px;
+      background: rgba(0,0,0,0.18);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      gap: 6px;
+      min-height: 200px;
+    }
+    .bulk {
+      height: 28px;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #6d5a48, #8a7460);
+    }
+    .bulk.tall { height: 46px; background: linear-gradient(90deg, #4d433c, #6a5c50); }
+    .slim {
+      height: 10px;
+      border-radius: 6px;
+      background: linear-gradient(90deg, rgba(214,184,130,0.35), rgba(242,223,182,0.7));
+      border: 1px solid rgba(242,223,182,0.35);
+    }
+    .compare-handle {
+      position: absolute;
+      top: 0; bottom: 0;
+      left: 50%;
+      width: 2px;
+      background: var(--gold-bright);
+      transform: translateX(-50%);
+      pointer-events: none;
+    }
+    .compare-handle::after {
+      content: "";
+      position: absolute;
+      top: 50%; left: 50%;
+      width: 42px; height: 42px;
+      border-radius: 50%;
+      border: 1px solid var(--gold);
+      background: rgba(7,8,11,0.8);
+      transform: translate(-50%, -50%);
+      box-shadow: 0 0 0 6px rgba(214,184,130,0.12);
+    }
+    .compare-copy p { color: var(--muted); margin: 0 0 12px; }
+    .mode-switch { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    .steps {
       display: grid;
       gap: 14px;
     }
-    .card {
-      background: var(--paper);
+    .step-card {
+      background: rgba(19, 23, 34, 0.78);
       border: 1px solid var(--line);
       border-radius: var(--radius);
       padding: 20px;
+      overflow: hidden;
     }
-    .product-visual {
-      background: linear-gradient(160deg, #f4efe6, #e4eee7);
-      border-radius: var(--radius);
+    .step-visual {
+      height: 132px;
+      border-radius: 16px;
+      margin-bottom: 16px;
+      background: linear-gradient(180deg, #1a2030, #10141d);
+      border: 1px solid rgba(214,184,130,0.12);
+      position: relative;
+      overflow: hidden;
+    }
+    .step-num {
+      color: var(--gold);
+      font-size: 0.75rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .step-card p { color: var(--muted); margin: 8px 0 0; }
+    .mini-bag {
+      position: absolute;
+      left: 50%; top: 50%;
+      width: 92px; height: 108px;
+      margin: -54px 0 0 -46px;
+      border-radius: 14px;
+      border: 1px solid rgba(242,223,182,0.4);
+      background: rgba(247,245,240,0.06);
+    }
+    .mini-zip {
+      position: absolute;
+      left: 10px; right: 10px; top: 12px;
+      height: 5px;
+      border-radius: 99px;
+      background: var(--gold);
+    }
+    .mini-cloth {
+      position: absolute;
+      left: 16px; right: 16px;
+      height: 14px;
+      border-radius: 6px;
+      background: #cbb89a;
+    }
+    .fill-anim .mini-cloth { animation: dropIn 2.4s ease-in-out infinite; }
+    .fill-anim .c1 { top: 28px; animation-delay: 0s; }
+    .fill-anim .c2 { top: 48px; animation-delay: 0.2s; background: #8d7a64; }
+    .fill-anim .c3 { top: 68px; animation-delay: 0.4s; background: #efe6d4; }
+    .zip-anim .mini-zip { animation: zipClose 2.2s ease-in-out infinite; transform-origin: left center; }
+    .roll-anim .mini-bag { animation: rollFlat 2.6s ease-in-out infinite; }
+    .air {
+      position: absolute;
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: rgba(242,223,182,0.55);
+      animation: airOut 2.6s ease-in-out infinite;
+    }
+    @keyframes dropIn {
+      0%, 12% { transform: translateY(-28px); opacity: 0; }
+      35%, 80% { transform: none; opacity: 1; }
+      100% { transform: translateY(-8px); opacity: 0.2; }
+    }
+    @keyframes zipClose {
+      0%, 20% { transform: scaleX(0.2); }
+      55%, 100% { transform: scaleX(1); }
+    }
+    @keyframes rollFlat {
+      0%, 20% { transform: scaleY(1); }
+      60%, 100% { transform: scaleY(0.38); }
+    }
+    @keyframes airOut {
+      0%, 40% { opacity: 0; transform: translate(70px, 70px); }
+      55% { opacity: 1; }
+      100% { opacity: 0; transform: translate(118px, 28px); }
+    }
+
+    .product-grid, .ship-grid, .faq-grid { display: grid; gap: 14px; }
+    .card {
+      background: rgba(19, 23, 34, 0.78);
       border: 1px solid var(--line);
-      padding: 18px;
-      min-height: 240px;
-      display: grid;
-      place-items: center;
+      border-radius: var(--radius);
+      padding: 22px;
     }
-    .feature-list { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 10px; }
-    .feature-list li {
-      display: grid;
-      grid-template-columns: 28px 1fr;
-      gap: 10px;
-      align-items: start;
-    }
-    .dot {
-      width: 28px; height: 28px; border-radius: 50%;
-      background: var(--sage-soft); color: var(--forest);
-      display: grid; place-items: center; font-size: 0.85rem; font-weight: 700;
-    }
-
-    .steps { counter-reset: step; }
-    .steps article { position: relative; padding-top: 8px; }
-    .steps .num {
-      width: 36px; height: 36px; border-radius: 50%;
-      background: var(--forest); color: #fff;
-      display: grid; place-items: center; font-weight: 700; margin-bottom: 10px;
-    }
-
+    .card p, .vat { color: var(--muted); }
     .sizes {
       display: grid;
-      grid-template-columns: 1fr;
       gap: 10px;
       margin-top: 16px;
     }
@@ -254,80 +581,98 @@
       gap: 12px;
       padding: 12px 14px;
       border-radius: 14px;
-      background: var(--warm);
+      background: rgba(7, 8, 11, 0.45);
       border: 1px solid var(--line);
     }
-
-    .pricing { padding-bottom: 12px; }
-    .price-grid { display: grid; gap: 14px; }
-    .price-card {
-      background: var(--paper);
-      border: 1.5px solid var(--line);
-      border-radius: 24px;
-      padding: 20px;
+    .feature-list { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 10px; }
+    .feature-list li {
       display: grid;
-      grid-template-rows: 28px auto auto auto 1fr auto auto;
+      grid-template-columns: 28px 1fr;
+      gap: 10px;
+      color: var(--muted);
+    }
+    .dot {
+      width: 28px; height: 28px; border-radius: 50%;
+      border: 1px solid var(--line-strong);
+      color: var(--gold);
+      display: grid; place-items: center;
+      font-size: 0.78rem; font-weight: 700;
+    }
+
+    .price-grid { display: grid; gap: 16px; }
+    .tilt-wrap { perspective: 1000px; }
+    .price-card {
+      position: relative;
+      background: linear-gradient(180deg, rgba(26,32,48,0.95), rgba(13,16,23,0.98));
+      border: 1px solid var(--line);
+      border-radius: 26px;
+      padding: 22px;
+      display: grid;
       gap: 10px;
       cursor: pointer;
       text-align: left;
       width: 100%;
       color: inherit;
       min-height: 100%;
+      transform-style: preserve-3d;
+      transition: transform 0.18s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+      overflow: hidden;
     }
+    .price-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 20%), rgba(242,223,182,0.16), transparent 42%);
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+    .price-card:hover::after, .price-card:focus-within::after { opacity: 1; }
     .price-card[aria-pressed="true"] {
-      border-color: var(--forest);
-      background: #f4faf6;
-      box-shadow: 0 0 0 4px rgba(31, 61, 50, 0.12), var(--shadow);
-    }
-    .price-card .pick {
-      justify-self: start;
-      font-size: 0.8rem;
-      font-weight: 700;
-      color: var(--sage);
-    }
-    .price-card[aria-pressed="true"] .pick { color: var(--forest); }
-    .price-card .set-cta {
-      width: 100%;
-      margin-top: 4px;
+      border-color: var(--gold);
+      box-shadow: 0 0 0 1px rgba(214,184,130,0.25), var(--shadow);
     }
     .price-card.best {
-      background: linear-gradient(180deg, #f7fbf8, #fff);
+      background:
+        radial-gradient(circle at 80% 0%, rgba(214,184,130,0.16), transparent 36%),
+        linear-gradient(180deg, #1c2232, #10141d);
+      border-color: var(--line-strong);
+      transform: translateZ(12px);
     }
     .badge {
       display: inline-flex;
-      align-items: center;
       width: fit-content;
       height: 28px;
-      background: var(--forest);
-      color: #f7f3ea;
+      align-items: center;
       border-radius: 999px;
       padding: 0 10px;
-      font-size: 0.75rem;
+      font-size: 0.72rem;
       font-weight: 700;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
+      background: rgba(214,184,130,0.12);
+      color: var(--gold-bright);
+      border: 1px solid var(--line);
     }
-    .badge.soft { background: var(--gold-soft); color: var(--forest-deep); }
+    .badge.gold {
+      background: linear-gradient(180deg, var(--gold-bright), var(--gold));
+      color: #1A140C;
+      border: 0;
+    }
     .price {
       font-family: var(--serif);
-      font-size: 2.1rem;
-      color: var(--forest-deep);
+      font-size: 2.5rem;
+      color: var(--ivory);
+      line-height: 1;
     }
-    .price small { font-family: var(--font); font-size: 0.85rem; color: var(--muted); font-weight: 500; }
-    .vat { color: var(--muted); font-size: 0.88rem; margin: 0; }
+    .price small { font-family: var(--sans); font-size: 0.82rem; color: var(--muted); font-weight: 500; }
     .set-contents { margin: 0; padding-left: 18px; color: var(--muted); }
-    .selected-note {
-      margin: 16px 0 0;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .ship-grid article h3 { font-size: 1.2rem; margin-bottom: 8px; color: var(--forest-deep); }
-    .ship-grid article p { margin: 0; color: var(--muted); }
-    .contact-mail { font-weight: 700; }
+    .pick { color: var(--gold); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+    .set-cta { width: 100%; position: relative; z-index: 1; }
+    .selected-note { margin: 16px 0 0; color: var(--muted); }
 
     details.faq {
-      background: var(--paper);
+      background: rgba(19, 23, 34, 0.78);
       border: 1px solid var(--line);
       border-radius: 16px;
       padding: 14px 16px;
@@ -336,36 +681,36 @@
     details.faq p { color: var(--muted); margin: 10px 0 0; }
 
     footer.site {
-      margin-top: 28px;
-      background: var(--forest-deep);
-      color: #e8efe9;
+      margin-top: 20px;
+      background: #05060A;
+      border-top: 1px solid var(--line);
       padding: 36px 0 28px;
     }
-    footer a { color: #f0e4d2; }
+    footer a { color: var(--gold-bright); }
     .footer-grid { display: grid; gap: 18px; }
     .legal-links { display: flex; flex-wrap: wrap; gap: 10px 16px; }
     .legal-links button {
       background: none;
       border: 0;
-      color: #f0e4d2;
+      color: var(--gold-bright);
       padding: 0;
       cursor: pointer;
       text-decoration: underline;
       text-underline-offset: 3px;
     }
-    .fine { color: #b7c6bc; font-size: 0.88rem; }
+    .fine { color: var(--faint); font-size: 0.88rem; }
 
     dialog {
-      border: 0;
+      border: 1px solid var(--line);
       border-radius: 24px;
       padding: 0;
       width: min(560px, calc(100% - 24px));
       max-height: calc(100vh - 24px);
-      background: var(--paper);
-      color: var(--ink);
+      background: var(--midnight);
+      color: var(--ivory);
       box-shadow: var(--shadow);
     }
-    dialog::backdrop { background: rgba(20, 41, 31, 0.48); }
+    dialog::backdrop { background: rgba(5, 6, 10, 0.72); }
     .dialog-body {
       padding: 18px 20px 16px;
       max-height: calc(100vh - 24px);
@@ -378,10 +723,9 @@
       align-items: start;
       margin-bottom: 12px;
     }
-    .dialog-head h2 { font-size: 1.5rem; }
     .icon-close {
-      width: 40px; height: 40px; border-radius: 50%;
-      border: 1px solid var(--line); background: var(--warm); cursor: pointer;
+      width: 42px; height: 42px; border-radius: 50%;
+      border: 1px solid var(--line); background: var(--slate); cursor: pointer;
     }
     .field { display: grid; gap: 6px; margin-bottom: 10px; }
     .field label { font-weight: 650; font-size: 0.92rem; }
@@ -390,18 +734,17 @@
       border: 1px solid var(--line);
       border-radius: 12px;
       padding: 11px 12px;
-      background: #fff;
+      background: var(--slate);
     }
     .hint { color: var(--muted); font-size: 0.88rem; margin: 0 0 14px; }
     .legal-copy { max-height: min(68vh, 640px); overflow: auto; color: var(--muted); }
-    .legal-copy h3 { font-family: var(--font); font-size: 1rem; color: var(--ink); margin: 16px 0 6px; }
-    .legal-copy p, .legal-copy li { font-size: 0.95rem; }
+    .legal-copy h3 { font-family: var(--sans); font-size: 1rem; color: var(--ivory); margin: 16px 0 6px; }
     .check { display: flex; gap: 8px; align-items: start; font-size: 0.9rem; color: var(--muted); margin-bottom: 14px; }
     .error { color: var(--danger); font-size: 0.88rem; min-height: 1.2em; margin: 0 0 8px; }
     .success {
       display: none;
-      background: var(--sage-soft);
-      color: var(--forest-deep);
+      background: rgba(201, 215, 196, 0.1);
+      color: var(--ok);
       border-radius: 14px;
       padding: 12px 14px;
       margin: 0 0 12px;
@@ -414,21 +757,25 @@
       position: sticky;
       bottom: 0;
       padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
-      background: #F6F1E8;
+      background: rgba(7, 8, 11, 0.88);
+      backdrop-filter: blur(16px);
       border-top: 1px solid var(--line);
       display: flex;
       gap: 10px;
-      z-index: 30;
+      z-index: 40;
     }
     .mobile-cta .btn { flex: 1; }
 
     @media (min-width: 760px) {
       .nav-links { display: flex; }
-      .hero { padding: 56px 0 36px; }
-      .hero-grid { grid-template-columns: 1.05fr 0.95fr; gap: 40px; }
+      .hero { padding: 48px 0 24px; }
+      .hero-grid { grid-template-columns: 0.95fr 1.05fr; gap: 40px; }
+      #hero-canvas, .css-fallback { height: 460px; }
+      .stage-shell { min-height: 560px; }
       .trust { grid-template-columns: repeat(4, 1fr); }
-      .product-grid { grid-template-columns: 0.9fr 1.1fr; align-items: stretch; }
-      .steps { grid-template-columns: repeat(4, 1fr); }
+      .compare { grid-template-columns: 1.15fr 0.85fr; align-items: center; }
+      .steps { grid-template-columns: repeat(3, 1fr); }
+      .product-grid { grid-template-columns: 1fr 1fr; }
       .sizes { grid-template-columns: repeat(3, 1fr); }
       .price-grid { grid-template-columns: repeat(3, 1fr); align-items: stretch; }
       .ship-grid { grid-template-columns: repeat(3, 1fr); }
@@ -439,15 +786,24 @@
     }
     @media (max-width: 759px) {
       .nav .btn { display: none; }
-      body { padding-bottom: 8px; }
+      .hero { padding-top: 18px; }
+      .hero-copy .lead { font-size: 0.98rem; }
+      .stage-shell { min-height: 0; }
+      .telemetry { grid-template-columns: repeat(3, 1fr); }
+      .telemetry article { padding: 8px 4px; }
+      .telemetry strong { font-size: 0.86rem; }
+      .telemetry span { font-size: 0.62rem; }
+      .scene-label { font-size: 0.62rem; letter-spacing: 0.1em; max-width: 42%; }
       dialog { width: min(560px, calc(100% - 16px)); max-height: calc(100dvh - 16px); }
-      .dialog-body { padding: 14px 16px 14px; max-height: calc(100dvh - 16px); }
-      .dialog-head { margin-bottom: 8px; }
-      .dialog-head h2 { font-size: 1.28rem; }
-      .field { margin-bottom: 8px; }
-      .field input, .field textarea, .field select { padding: 9px 11px; }
-      .check { margin-bottom: 8px; }
-      .hint { margin-bottom: 8px; }
+      .dialog-body { max-height: calc(100dvh - 16px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+      .reveal, .reveal.pending { opacity: 1; transform: none; }
     }
   </style>
 </head>
@@ -458,16 +814,18 @@
     <div class="wrap nav">
       <a class="brand" href="#top" aria-label="PlatzWunder Startseite">
         <svg viewBox="0 0 64 64" aria-hidden="true">
-          <rect width="64" height="64" rx="16" fill="#1F3D32"/>
-          <path d="M18 20h28v26H18z" fill="none" stroke="#F6F1E8" stroke-width="3"/>
-          <path d="M32 20v26M18 33h28" stroke="#C4A574" stroke-width="2.4"/>
+          <rect width="64" height="64" rx="16" fill="#131722"/>
+          <rect x="14" y="18" width="36" height="28" rx="6" fill="none" stroke="#D6B882" stroke-width="2.2"/>
+          <path d="M18 24h28" stroke="#F2DFB6" stroke-width="2"/>
+          <circle cx="32" cy="36" r="4" fill="none" stroke="#D6B882" stroke-width="1.8"/>
         </svg>
         PlatzWunder
       </a>
       <nav class="nav-links" aria-label="Hauptnavigation">
-        <a href="#produkt">Produkt</a>
+        <a href="#kompression">3D erleben</a>
+        <a href="#vergleich">Vergleich</a>
         <a href="#sets">Sets &amp; Preise</a>
-        <a href="#versand">Versand &amp; Rückgabe</a>
+        <a href="#versand">Versand</a>
         <a href="#faq">FAQ</a>
       </nav>
       <a class="btn btn-primary" href="#anfrage" data-checkout-cta>Jetzt anfragen</a>
@@ -477,191 +835,287 @@
   <main id="inhalt">
     <section class="hero" id="top">
       <div class="wrap hero-grid">
-        <div>
-          <p class="eyebrow">Moderne Aufbewahrung · Deutschland &amp; DACH</p>
-          <h1>Bis zu 80&nbsp;% mehr Platz im Kleiderschrank – ganz ohne Pumpe.</h1>
-          <p class="lead">PlatzWunder 3D Vakuum-Aufbewahrungsbeutel mit No-Pump Roll-System: luftdicht, staub- und feuchtigkeitsgeschützt und wiederverwendbar für Winterjacken, Bettwäsche und Pullover.</p>
+        <div class="hero-copy">
+          <p class="eyebrow">No-Pump 3D · Deutschland &amp; DACH</p>
+          <h1>Raum, der wieder <em>Ihnen</em> gehört.</h1>
+          <p class="lead">PlatzWunder verdichtet Winterjacken, Kaschmir und Bettwäsche in einem ruhigen Handgriff. Ohne Pumpe, ohne Lärm – mit einem klaren, flachen Stapel statt voluminöser Unordnung.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#sets">Sets &amp; Preise ansehen</a>
-            <a class="btn btn-ghost" href="#anfrage" data-checkout-cta>Jetzt anfragen / Vorbestellen</a>
+            <a class="btn btn-primary" href="#sets">Sets &amp; Preise</a>
+            <a class="btn btn-ghost" href="#kompression">3D Kompression erleben</a>
           </div>
           <div class="hero-meta">
             <span>Preise inkl. 19&nbsp;% MwSt.</span>
-            <span>Versand DE/EU in 2–5 Werktagen</span>
+            <span>3–5 Werktage in DE mit DHL</span>
             <span>14 Tage Widerrufsrecht</span>
           </div>
         </div>
-        <div class="hero-art" aria-hidden="true">
-          <svg viewBox="0 0 520 420" role="img">
-            <title>Illustration eines aufgeräumten Kleiderschranks mit PlatzWunder Beuteln</title>
-            <rect x="28" y="24" width="464" height="372" rx="28" fill="#F7F1E6"/>
-            <rect x="58" y="52" width="404" height="316" rx="18" fill="#EFE6D6" stroke="#D9CBB6" stroke-width="3"/>
-            <rect x="78" y="72" width="170" height="276" rx="12" fill="#FBF8F3" stroke="#CDBFAE" stroke-width="2"/>
-            <rect x="272" y="72" width="170" height="276" rx="12" fill="#FBF8F3" stroke="#CDBFAE" stroke-width="2"/>
-            <path d="M248 72v276" stroke="#CDBFAE" stroke-width="3"/>
-            <rect x="96" y="92" width="134" height="18" rx="6" fill="#D7E4DB"/>
-            <rect x="96" y="122" width="134" height="54" rx="10" fill="#5E7F6E"/>
-            <rect x="104" y="132" width="118" height="10" rx="5" fill="#DCE8E0"/>
-            <rect x="96" y="188" width="134" height="54" rx="10" fill="#3F6B56"/>
-            <rect x="104" y="198" width="118" height="10" rx="5" fill="#DCE8E0"/>
-            <rect x="96" y="254" width="134" height="54" rx="10" fill="#1F3D32"/>
-            <rect x="104" y="264" width="118" height="10" rx="5" fill="#C4A574"/>
-            <path d="M292 108c18-22 48-22 66 0" fill="none" stroke="#B8956A" stroke-width="4"/>
-            <path d="M308 108v28h34v-28" fill="#E7D3B4"/>
-            <rect x="292" y="156" width="130" height="70" rx="12" fill="#D7E4DB" stroke="#5E7F6E" stroke-width="2"/>
-            <path d="M304 176h106M304 196h78" stroke="#5E7F6E" stroke-width="3" stroke-linecap="round"/>
-            <rect x="292" y="240" width="130" height="70" rx="12" fill="#F0E4D2" stroke="#B8956A" stroke-width="2"/>
-            <path d="M304 260h106M304 280h78" stroke="#B8956A" stroke-width="3" stroke-linecap="round"/>
-            <circle cx="163" cy="78" r="5" fill="#B8956A"/>
-            <circle cx="357" cy="78" r="5" fill="#B8956A"/>
-          </svg>
-        </div>
-      </div>
-    </section>
 
-    <div class="wrap trust" aria-label="Produktvorteile">
-      <article>
-        <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#DCE8E0"/><path d="M9 17h14M16 10v14" stroke="#1F3D32" stroke-width="2" stroke-linecap="round"/><path d="M11 12l10 10" stroke="#B8956A" stroke-width="2"/></svg>
-        <strong>Ohne Pumpe</strong>
-        <span>Luft einfach herausrollen</span>
-      </article>
-      <article>
-        <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#DCE8E0"/><rect x="9" y="10" width="14" height="13" rx="3" fill="none" stroke="#1F3D32" stroke-width="2"/><path d="M12 16h8" stroke="#1F3D32" stroke-width="2"/></svg>
-        <strong>Luftdicht</strong>
-        <span>Schutz vor Staub und Feuchte</span>
-      </article>
-      <article>
-        <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#DCE8E0"/><path d="M11 20c0-5 10-5 10 0" fill="none" stroke="#1F3D32" stroke-width="2"/><path d="M16 9v6" stroke="#1F3D32" stroke-width="2"/><path d="M13 12l3-3 3 3" fill="none" stroke="#1F3D32" stroke-width="2"/></svg>
-        <strong>Wiederverwendbar</strong>
-        <span>Für Saisonwechsel gedacht</span>
-      </article>
-      <article>
-        <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="#DCE8E0"/><path d="M8 20h16M10 16h12M12 12h8" stroke="#1F3D32" stroke-width="2" stroke-linecap="round"/></svg>
-        <strong>Mehr Stauraum</strong>
-        <span>Bis zu 80&nbsp;% Volumenersparnis</span>
-      </article>
-    </div>
-
-    <section id="produkt">
-      <div class="wrap">
-        <div class="section-head">
-          <h2>PlatzWunder 3D Vakuum-Aufbewahrungsbeutel</h2>
-          <p>Das No-Pump Roll-System verdichtet Textilien ohne Strom, ohne Adapter und ohne lautes Absaugen. Ideal für den saisonalen Wechsel in deutschen Haushalten.</p>
-        </div>
-        <div class="product-grid">
-          <div class="product-visual" aria-hidden="true">
-            <svg viewBox="0 0 360 280">
-              <rect x="40" y="36" width="280" height="200" rx="24" fill="#fff" stroke="#D9CBB6" stroke-width="3"/>
-              <rect x="62" y="58" width="236" height="156" rx="16" fill="#E7F0EA" stroke="#5E7F6E" stroke-width="2"/>
-              <path d="M78 86h204M78 118h160M78 150h188" stroke="#3F6B56" stroke-width="8" stroke-linecap="round" opacity="0.35"/>
-              <rect x="128" y="168" width="104" height="28" rx="14" fill="#1F3D32"/>
-              <circle cx="180" cy="182" r="7" fill="#C4A574"/>
-              <text x="180" y="252" text-anchor="middle" fill="#1F3D32" font-size="16" font-family="Georgia, serif">Rollen · Schließen · Verstauen</text>
-            </svg>
+        <div class="stage-shell" id="kompression" data-webgl="pending">
+          <p class="stage-hint">Ziehen zum Drehen</p>
+          <canvas id="hero-canvas" aria-label="Interaktive 3D-Ansicht des PlatzWunder Vakuumbeutels"></canvas>
+          <div class="css-fallback" id="css-fallback" aria-hidden="true">
+            <div class="css-bag" id="css-bag">
+              <div class="face"></div>
+              <div class="zip"></div>
+              <div class="valve"></div>
+            </div>
           </div>
-          <div class="card">
-            <h3>Für Winterjacken, Bettwäsche und Pullover</h3>
-            <p class="vat">Die 3D-Form gibt dicken Textilien Halt. Nach dem Einrollen entweicht die Luft über das Ventil, der Beutel bleibt flach und stapelbar.</p>
-            <ul class="feature-list">
-              <li><span class="dot">1</span><span><strong>No-Pump Roll-System:</strong> einfach zusammenrollen, fertig. Keine Pumpe, kein Stromanschluss.</span></li>
-              <li><span class="dot">2</span><span><strong>Luftdicht verschlossen:</strong> Ventil und Dichtkante halten die Luft draußen.</span></li>
-              <li><span class="dot">3</span><span><strong>Staub- und feuchtigkeitsgeschützt:</strong> geeignet für Keller, Dachboden und Schrank.</span></li>
-              <li><span class="dot">4</span><span><strong>Wiederverwendbar:</strong> nach dem Öffnen erneut befüllen und einrollen.</span></li>
-            </ul>
-            <div class="sizes">
-              <div class="size"><strong>M</strong><span>50 × 70 cm</span></div>
-              <div class="size"><strong>L</strong><span>60 × 80 cm</span></div>
-              <div class="size"><strong>XL</strong><span>80 × 100 cm</span></div>
+          <div class="compress-panel">
+            <div class="compress-head">
+              <strong>3D Kompression erleben</strong>
+              <button class="btn btn-ghost compress-toggle" type="button" id="compress-toggle">Komprimieren</button>
+            </div>
+            <div class="slider-row">
+              <span>100&nbsp;%</span>
+              <input id="compress-slider" type="range" min="0" max="100" value="0" aria-label="Kompression von voluminös bis ultraflach">
+              <span>20&nbsp;%</span>
+            </div>
+            <div class="telemetry" aria-live="polite">
+              <article>
+                <strong id="tel-volume">−0&nbsp;%</strong>
+                <span>Volumen</span>
+              </article>
+              <article>
+                <strong id="tel-space">1×</strong>
+                <span>Stauraum</span>
+              </article>
+              <article>
+                <strong>0 Sek.</strong>
+                <span>Pumpe nötig</span>
+              </article>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section>
+    <div class="wrap trust reveal" aria-label="Produktvorteile">
+      <article>
+        <strong>Ohne Pumpe</strong>
+        <span>Einrollen, Ventil arbeiten lassen.</span>
+      </article>
+      <article>
+        <strong>Doppel-Zip</strong>
+        <span>Champagnerfarbene Dichtschiene.</span>
+      </article>
+      <article>
+        <strong>Wiederverwendbar</strong>
+        <span>Für den saisonalen Wechsel gedacht.</span>
+      </article>
+      <article>
+        <strong>Bis −80&nbsp;% Volumen</strong>
+        <span>Flach stapelbar in Schrank und Koffer.</span>
+      </article>
+    </div>
+
+    <section id="vergleich">
       <div class="wrap">
-        <div class="section-head">
-          <h2>In vier Schritten zum freien Fach</h2>
-          <p>Das Roll-System ist bewusst einfach gehalten – auch ohne Anleitung auf dem Küchentisch verständlich.</p>
+        <div class="section-head reveal">
+          <p class="eyebrow">Vorher / Nachher</p>
+          <h2>Derselbe Inhalt. Ein anderer Raum.</h2>
+          <p>Schieben Sie den Vergleich und sehen Sie, wie voluminöse Textilien zu ruhigen PlatzWunder-Stapeln werden – im Kleiderschrank und im Koffer.</p>
+        </div>
+        <div class="compare reveal">
+          <div>
+            <div class="compare-stage" id="compare-stage">
+              <div class="compare-pane after" id="compare-after">
+                <span class="scene-label">Nachher</span>
+                <div class="wardrobe" id="after-wardrobe">
+                  <div class="bay">
+                    <div class="slim"></div><div class="slim"></div><div class="slim"></div><div class="slim"></div><div class="slim"></div>
+                  </div>
+                  <div class="bay">
+                    <div class="slim"></div><div class="slim"></div><div class="slim"></div><div class="slim"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="compare-pane before" id="compare-before">
+                <span class="scene-label">Vorher</span>
+                <div class="wardrobe" id="before-wardrobe">
+                  <div class="bay">
+                    <div class="bulk tall"></div><div class="bulk"></div><div class="bulk tall"></div><div class="bulk"></div>
+                  </div>
+                  <div class="bay">
+                    <div class="bulk"></div><div class="bulk tall"></div><div class="bulk"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="compare-handle" id="compare-handle"></div>
+            </div>
+            <div class="slider-row" style="margin-top:12px">
+              <span>Vorher</span>
+              <input id="compare-slider" type="range" min="0" max="100" value="50" aria-label="Vergleich vorher und nachher">
+              <span>Nachher</span>
+            </div>
+          </div>
+          <div class="compare-copy">
+            <div class="mode-switch">
+              <button class="btn btn-primary" type="button" data-compare-mode="schrank" aria-pressed="true">Kleiderschrank</button>
+              <button class="btn btn-ghost" type="button" data-compare-mode="koffer" aria-pressed="false">Koffer</button>
+            </div>
+            <p style="margin-top:16px">Links bleibt der Alltag: Jacken, Decken, Pullover in voller Höhe. Rechts liegen dieselben Teile als flache, geschützte Stapel. Der gewonnene Platz bleibt sichtbar – ohne Übertreibung, ohne Countdown.</p>
+            <p>Die 3D-Form hält dicke Textilien in Position. Nach dem Schließen des Doppel-Zips entweicht die Luft über das Einweg-Ventil.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="anwendung">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Anwendung</p>
+          <h2>Ohne Pumpe. In 30 Sekunden.</h2>
+          <p>Drei ruhige Schritte. Kein Adapter, kein Strom, kein zweites Gerät.</p>
         </div>
         <div class="steps">
-          <article class="card"><div class="num">1</div><h3>Einlegen</h3><p class="vat">Jacken, Bettwäsche oder Pullover flach in den Beutel legen.</p></article>
-          <article class="card"><div class="num">2</div><h3>Rollen</h3><p class="vat">Vom geschlossenen Ende her fest einrollen und die Luft herausdrücken.</p></article>
-          <article class="card"><div class="num">3</div><h3>Schließen</h3><p class="vat">Ventil und Dichtkante sorgfältig verschließen.</p></article>
-          <article class="card"><div class="num">4</div><h3>Verstauen</h3><p class="vat">Flach stapeln und den gewonnenen Platz im Schrank nutzen.</p></article>
+          <article class="step-card reveal">
+            <div class="step-visual fill-anim" aria-hidden="true">
+              <div class="mini-bag">
+                <div class="mini-zip"></div>
+                <div class="mini-cloth c1"></div>
+                <div class="mini-cloth c2"></div>
+                <div class="mini-cloth c3"></div>
+              </div>
+            </div>
+            <div class="step-num">Schritt 1</div>
+            <h3>Befüllen</h3>
+            <p>Textilien flach einlegen. Die 3D-Kammer gibt Jacken und Decken Halt, ohne sie zu knicken.</p>
+          </article>
+          <article class="step-card reveal">
+            <div class="step-visual zip-anim" aria-hidden="true">
+              <div class="mini-bag">
+                <div class="mini-zip"></div>
+                <div class="mini-cloth c1" style="top:32px"></div>
+                <div class="mini-cloth c2" style="top:52px;background:#8d7a64"></div>
+                <div class="mini-cloth c3" style="top:72px;background:#efe6d4"></div>
+              </div>
+            </div>
+            <div class="step-num">Schritt 2</div>
+            <h3>Doppel-Zip schließen</h3>
+            <p>Die doppelte Schiene schließt den Beutel luftdicht. Ein kurzer Zug genügt.</p>
+          </article>
+          <article class="step-card reveal">
+            <div class="step-visual roll-anim" aria-hidden="true">
+              <div class="mini-bag">
+                <div class="mini-zip"></div>
+                <div class="mini-cloth c1" style="top:36px"></div>
+                <div class="mini-cloth c2" style="top:54px;background:#8d7a64"></div>
+              </div>
+              <span class="air" style="left:58%;top:42%"></span>
+              <span class="air" style="left:62%;top:50%;animation-delay:.2s"></span>
+            </div>
+            <div class="step-num">Schritt 3</div>
+            <h3>Einrollen &amp; Luft entweicht</h3>
+            <p>Vom geschlossenen Ende her einrollen. Die Luft verlässt den Beutel über das Einweg-Ventil.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="produkt">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Das Objekt</p>
+          <h2>PlatzWunder No-Pump 3D Vakuumbeutel</h2>
+          <p>Satinierte Polymerfolie, eine präzise Doppelschiene und ein geprägtes Einweg-Ventil. Gedacht für deutsche Haushalte, die Ordnung ohne Gerätepark wollen.</p>
+        </div>
+        <div class="product-grid">
+          <article class="card reveal">
+            <h3>Drei Größen, ein System</h3>
+            <p class="vat">Jedes Set mischt M, L und XL, damit Pullover, Jacken und Bettwäsche denselben ruhigen Stapel bilden.</p>
+            <div class="sizes">
+              <div class="size"><strong>M</strong><span>50 × 70 cm</span></div>
+              <div class="size"><strong>L</strong><span>60 × 80 cm</span></div>
+              <div class="size"><strong>XL</strong><span>80 × 100 cm</span></div>
+            </div>
+          </article>
+          <article class="card reveal">
+            <h3>Material und Schutz</h3>
+            <ul class="feature-list">
+              <li><span class="dot">1</span><span><strong>No-Pump Roll-System:</strong> Luft entweicht beim Einrollen über das Ventil.</span></li>
+              <li><span class="dot">2</span><span><strong>Luftdicht:</strong> Doppel-Zip und Ventil halten Staub und Feuchte fern.</span></li>
+              <li><span class="dot">3</span><span><strong>Wiederverwendbar:</strong> nach dem Öffnen erneut befüllen und schließen.</span></li>
+              <li><span class="dot">4</span><span><strong>Für Schrank, Keller und Reise:</strong> flach stapelbar, ohne Pumpe im Gepäck.</span></li>
+            </ul>
+          </article>
         </div>
       </div>
     </section>
 
     <section class="pricing" id="sets">
       <div class="wrap">
-        <div class="section-head">
-          <h2>Transparente Sets, faire Preise</h2>
-          <p>Alle Preise verstehen sich inklusive 19&nbsp;% MwSt. Das 6er-Set können Sie direkt über Stripe kaufen. Für das 12er- und 18er-Set senden Sie vorerst eine unverbindliche Anfrage oder Vorbestellung per E-Mail.</p>
+        <div class="section-head reveal">
+          <p class="eyebrow">Sets</p>
+          <h2>Drei Formate. Klare Preise.</h2>
+          <p>Alle Preise inklusive 19&nbsp;% MwSt. Das 6er-Set ist direkt über Stripe erhältlich. Für das 12er- und 18er-Set öffnet sich eine Reservierung, bis der jeweilige Zahlungslink hinterlegt ist.</p>
         </div>
         <div class="price-grid" role="group" aria-label="Set-Auswahl">
-          <article class="price-card" data-set="starter" aria-pressed="false">
-            <span class="badge soft">Starter</span>
-            <h3>6er-Set</h3>
-            <p class="price">29,90&nbsp;€ <small>inkl. MwSt.</small></p>
-            <p class="vat">2× M 50×70 cm · 2× L 60×80 cm · 2× XL 80×100 cm</p>
-            <ul class="set-contents">
-              <li>Ideal zum Ausprobieren</li>
-              <li>Direktkauf über Stripe</li>
-            </ul>
-            <span class="pick">Set auswählen</span>
-            <a class="btn btn-primary set-cta" data-set-cta="starter" href="https://buy.stripe.com/fZu6oA0Kc94z5xP29keAg00" target="_blank" rel="noopener noreferrer">Jetzt kaufen – 29,90&nbsp;€</a>
-          </article>
-          <article class="price-card best" data-set="bestseller" aria-pressed="true">
-            <span class="badge">Bestseller</span>
-            <h3>12er-Set</h3>
-            <p class="price">49,90&nbsp;€ <small>inkl. MwSt.</small></p>
-            <p class="vat">4× M · 4× L · 4× XL</p>
-            <ul class="set-contents">
-              <li>Ausgewogene Größenmischung</li>
-              <li>Kostenloser Versand in DE</li>
-            </ul>
-            <span class="pick">Ausgewählt</span>
-            <a class="btn btn-primary set-cta" data-set-cta="bestseller" href="#anfrage">Jetzt anfragen / Vorbestellen</a>
-          </article>
-          <article class="price-card" data-set="familie" aria-pressed="false">
-            <span class="badge soft">Familien-Set</span>
-            <h3>18er-Set</h3>
-            <p class="price">69,90&nbsp;€ <small>inkl. MwSt.</small></p>
-            <p class="vat">6× M · 6× L · 6× XL</p>
-            <ul class="set-contents">
-              <li>Für Haushalt und Saisonwechsel</li>
-              <li>Kostenloser Versand in DE</li>
-            </ul>
-            <span class="pick">Set auswählen</span>
-            <a class="btn btn-primary set-cta" data-set-cta="familie" href="#anfrage">Jetzt anfragen / Vorbestellen</a>
-          </article>
+          <div class="tilt-wrap">
+            <article class="price-card reveal" data-set="starter" aria-pressed="false">
+              <span class="badge">Starter</span>
+              <h3>6er-Set</h3>
+              <p class="price">29,90&nbsp;€ <small>inkl. MwSt.</small></p>
+              <p class="vat">2× M 50×70 cm · 2× L 60×80 cm · 2× XL 80×100 cm</p>
+              <ul class="set-contents">
+                <li>Zum Kennenlernen des Systems</li>
+                <li>Direktkauf über Stripe</li>
+              </ul>
+              <span class="pick">Set auswählen</span>
+              <a class="btn btn-primary set-cta" data-set-cta="starter" href="https://buy.stripe.com/fZu6oA0Kc94z5xP29keAg00" target="_blank" rel="noopener noreferrer">Jetzt kaufen – 29,90&nbsp;€</a>
+            </article>
+          </div>
+          <div class="tilt-wrap">
+            <article class="price-card best reveal" data-set="bestseller" aria-pressed="true">
+              <span class="badge gold">Bestseller</span>
+              <h3>12er-Set</h3>
+              <p class="price">49,90&nbsp;€ <small>inkl. MwSt.</small></p>
+              <p class="vat">4× M · 4× L · 4× XL</p>
+              <ul class="set-contents">
+                <li>Ausgewogene Größenmischung</li>
+                <li>Kostenloser Versand in DE</li>
+              </ul>
+              <span class="pick">Ausgewählt</span>
+              <a class="btn btn-primary set-cta" data-set-cta="bestseller" href="#anfrage">Jetzt reservieren</a>
+            </article>
+          </div>
+          <div class="tilt-wrap">
+            <article class="price-card reveal" data-set="familie" aria-pressed="false">
+              <span class="badge">Familien-Set</span>
+              <h3>18er-Set</h3>
+              <p class="price">69,90&nbsp;€ <small>inkl. MwSt.</small></p>
+              <p class="vat">6× M · 6× L · 6× XL</p>
+              <ul class="set-contents">
+                <li>Für Haushalt und Saisonwechsel</li>
+                <li>Kostenloser Versand in DE</li>
+              </ul>
+              <span class="pick">Set auswählen</span>
+              <a class="btn btn-primary set-cta" data-set-cta="familie" href="#anfrage">Jetzt reservieren</a>
+            </article>
+          </div>
         </div>
         <p class="selected-note" id="selected-note">Ausgewählt: 12er-Set (Bestseller) – 49,90&nbsp;€ inkl. 19&nbsp;% MwSt., kostenloser Versand in DE.</p>
-        <div class="hero-actions" style="margin-top:16px">
-          <a class="btn btn-primary" href="#anfrage" data-checkout-cta>Jetzt anfragen / Vorbestellen</a>
-        </div>
       </div>
     </section>
 
     <section id="versand">
       <div class="wrap">
-        <div class="section-head">
-          <h2>Versand, Rückgabe und Kundenservice</h2>
-          <p>Klare Angaben zu Lieferung und Widerruf – damit Sie vor der Anfrage wissen, woran Sie sind.</p>
+        <div class="section-head reveal">
+          <p class="eyebrow">Service</p>
+          <h2>Versand, Rückgabe, Kontakt</h2>
+          <p>Klare Angaben, bevor Sie kaufen oder reservieren.</p>
         </div>
         <div class="ship-grid">
-          <article class="card">
+          <article class="card reveal">
             <h3>Versand</h3>
-            <p>Versand innerhalb Deutschlands und der EU in 2–5 Werktagen. Beim 12er-Set und 18er-Set ist der Versand innerhalb Deutschlands kostenlos. Weitere Versandkosten nennen wir Ihnen in der Auftragsbestätigung.</p>
+            <p>Lieferung innerhalb Deutschlands in 3–5 Werktagen mit DHL-Sendungsverfolgung. Beim 12er-Set und 18er-Set ist der Versand innerhalb Deutschlands kostenlos. Weitere Versandkosten nennen wir vor Vertragsschluss.</p>
           </article>
-          <article class="card">
+          <article class="card reveal">
             <h3>14 Tage Widerruf</h3>
-            <p>Verbraucherinnen und Verbraucher haben ein gesetzliches Widerrufsrecht von 14 Tagen. Die vollständige Widerrufsbelehrung finden Sie im Fußbereich dieser Seite.</p>
+            <p>Verbraucherinnen und Verbraucher haben ein gesetzliches Widerrufsrecht von 14 Tagen. Die vollständige Belehrung finden Sie im Fußbereich.</p>
           </article>
-          <article class="card">
+          <article class="card reveal">
             <h3>Kundenservice</h3>
-            <p>Fragen zu Sets, Lieferung oder Rückgabe richten Sie bitte an <a class="contact-mail" href="mailto:egashi40@mail.grokbot.com">egashi40@mail.grokbot.com</a>.</p>
+            <p>Fragen zu Sets, Lieferung oder Rückgabe: <a href="mailto:egashi40@mail.grokbot.com">egashi40@mail.grokbot.com</a>.</p>
           </article>
         </div>
       </div>
@@ -669,26 +1123,26 @@
 
     <section id="faq">
       <div class="wrap">
-        <div class="section-head">
-          <h2>Häufige Fragen</h2>
-          <p>Kurze Antworten zu Anwendung, Bestellung und Rückgabe.</p>
+        <div class="section-head reveal">
+          <p class="eyebrow">Fragen</p>
+          <h2>Kurz und verbindlich</h2>
         </div>
         <div class="faq-grid">
-          <details class="faq">
+          <details class="faq reveal">
             <summary>Brauche ich wirklich keine Pumpe?</summary>
-            <p>Nein. Beim No-Pump Roll-System rollen Sie den Beutel ein und drücken die Luft über das Ventil heraus.</p>
+            <p>Nein. Nach dem Schließen des Doppel-Zips rollen Sie den Beutel ein. Die Luft entweicht über das Einweg-Ventil.</p>
           </details>
-          <details class="faq">
+          <details class="faq reveal">
             <summary>Wofür eignen sich die Beutel?</summary>
-            <p>Für Winterjacken, Bettwäsche, Pullover und ähnliche Textilien. Die drei Größen M, L und XL decken typische Haushaltsmengen ab.</p>
+            <p>Für Winterjacken, Bettwäsche, Pullover und ähnliche Textilien. Die Größen M, L und XL decken typische Haushaltsmengen ab.</p>
           </details>
-          <details class="faq">
+          <details class="faq reveal">
             <summary>Wie bestelle ich?</summary>
-            <p>Das 6er-Set kaufen Sie über den Stripe-Zahlungslink. Für das 12er- und 18er-Set öffnen Sie „Jetzt anfragen / Vorbestellen“; es öffnet sich Ihr E-Mail-Programm mit einer vorbereiteten Nachricht an den Kundenservice.</p>
+            <p>Das 6er-Set kaufen Sie über den Stripe-Zahlungslink. Für das 12er- und 18er-Set öffnet sich eine Reservierung per E-Mail an den Kundenservice, solange kein Zahlungslink hinterlegt ist.</p>
           </details>
-          <details class="faq">
+          <details class="faq reveal">
             <summary>Sind die Preise Endpreise?</summary>
-            <p>Ja. Alle angegebenen Set-Preise enthalten 19&nbsp;% MwSt. Versandkosten, soweit sie anfallen, werden vor Vertragsschluss mitgeteilt.</p>
+            <p>Ja. Alle Set-Preise enthalten 19&nbsp;% MwSt. Versandkosten, soweit sie anfallen, werden vor Vertragsschluss mitgeteilt.</p>
           </details>
         </div>
       </div>
@@ -699,7 +1153,7 @@
     <div class="wrap footer-grid">
       <div>
         <strong>PlatzWunder</strong>
-        <p class="fine">Moderne Aufbewahrungs- und Schranklösungen für Deutschland &amp; DACH.<br>
+        <p class="fine">No-Pump 3D Vakuumbeutel für Deutschland &amp; DACH.<br>
         Inhaber: Endrit Gashi · Deutschland<br>
         E-Mail: <a href="mailto:egashi40@mail.grokbot.com">egashi40@mail.grokbot.com</a></p>
       </div>
@@ -724,8 +1178,8 @@
     <form class="dialog-body" id="inquiry-form" method="dialog" novalidate>
       <div class="dialog-head">
         <div>
-          <h2 id="inquiry-title">Jetzt anfragen / Vorbestellen</h2>
-          <p class="hint">Ihre Anfrage öffnet eine E-Mail an den Kundenservice. Das 6er-Set können Sie alternativ direkt über Stripe kaufen.</p>
+          <h2 id="inquiry-title">Reservierung / Direktbestellung</h2>
+          <p class="hint">Ihre Nachricht öffnet eine E-Mail an <a href="mailto:egashi40@mail.grokbot.com">egashi40@mail.grokbot.com</a>. Das 6er-Set können Sie alternativ direkt über Stripe kaufen.</p>
         </div>
         <button class="icon-close" type="button" data-close-dialog aria-label="Schließen">×</button>
       </div>
@@ -753,7 +1207,7 @@
         <input id="inq-privacy" type="checkbox">
         <span>Ich habe die Datenschutzerklärung gelesen und bin mit der Bearbeitung meiner Anfrage per E-Mail einverstanden.</span>
       </label>
-      <p class="hint"><button type="button" data-legal="datenschutz" style="background:none;border:0;padding:0;color:var(--forest);text-decoration:underline;cursor:pointer">Datenschutzerklärung öffnen</button></p>
+      <p class="hint"><button type="button" data-legal="datenschutz" style="background:none;border:0;padding:0;color:var(--gold-bright);text-decoration:underline;cursor:pointer">Datenschutzerklärung öffnen</button></p>
       <p class="error" id="inquiry-error" role="alert"></p>
       <p class="success" id="inquiry-success" role="status"></p>
       <button class="btn btn-primary" type="submit" style="width:100%">Anfrage per E-Mail senden</button>
@@ -779,12 +1233,14 @@
       Deutschland<br>
       E-Mail: <a href="mailto:egashi40@mail.grokbot.com">egashi40@mail.grokbot.com</a>
     </p>
+    <h3>Hinweis zur Anbieterkennzeichnung</h3>
+    <p>Eine ladungsfähige Anschrift sowie weitere gesetzlich erforderliche Register- oder Steuerangaben werden ergänzt, sobald sie für dieses Angebot vorliegen. Es werden keine Platzhalter-Firmen, keine erfundenen Handelsregisternummern und keine erfundenen Umsatzsteuer-Identifikationsnummern angegeben.</p>
     <h3>Kontakt</h3>
     <p>Kundenservice und rechtliche Anfragen: <a href="mailto:egashi40@mail.grokbot.com">egashi40@mail.grokbot.com</a></p>
     <h3>Verantwortlich für den Inhalt</h3>
     <p>Endrit Gashi, Deutschland</p>
-    <h3>Hinweis</h3>
-    <p>Diese Website dient der Information, dem Direktkauf des 6er-Sets über Stripe sowie der unverbindlichen Anfrage bzw. Vorbestellung für weitere Sets. Bei einer E-Mail-Anfrage kommt ein Vertrag erst mit unserer ausdrücklichen Auftragsbestätigung zustande.</p>
+    <h3>Hinweis zum Vertragsschluss</h3>
+    <p>Diese Website dient der Information, dem Direktkauf des 6er-Sets über Stripe sowie der Reservierung weiterer Sets. Bei einer E-Mail-Anfrage kommt ein Vertrag erst mit ausdrücklicher Auftragsbestätigung zustande.</p>
   </template>
 
   <template id="tpl-datenschutz">
@@ -792,16 +1248,16 @@
     <h3>1. Überblick</h3>
     <p>Wir verarbeiten personenbezogene Daten nur, soweit dies für den Betrieb dieser Website und die Bearbeitung Ihrer Anfrage erforderlich ist. Es werden keine Analyse- oder Werbe-Cookies gesetzt.</p>
     <h3>2. Hosting</h3>
-    <p>Diese Website wird über GitHub Pages bereitgestellt. Beim Aufruf können technisch notwendige Server-Logdaten (z.&nbsp;B. IP-Adresse, Zeitpunkt, aufgerufene Seite, User-Agent) durch den Hostinganbieter verarbeitet werden. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einem sicheren, funktionsfähigen Angebot).</p>
-    <h3>3. Kontakt per E-Mail</h3>
-    <p>Wenn Sie uns per E-Mail oder über das Anfrageformular kontaktieren, verarbeiten wir die von Ihnen mitgeteilten Daten (Name, E-Mail-Adresse, gewähltes Set, Nachrichteninhalt) zur Bearbeitung der Anfrage. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (vorvertragliche Maßnahmen) bzw. Art. 6 Abs. 1 lit. f DSGVO. Das Formular öffnet Ihr lokales E-Mail-Programm; die Nachricht wird erst versendet, wenn Sie sie dort absenden.</p>
-    <p>Wenn Sie ein Set über einen Stripe-Zahlungslink kaufen, werden Sie zu Stripe weitergeleitet. Die Zahlungsabwicklung erfolgt durch Stripe. Dabei gelten die Datenschutzhinweise von Stripe.</p>
-    <h3>4. Speicherdauer</h3>
-    <p>Anfragedaten speichern wir, solange dies zur Bearbeitung und für gesetzliche Aufbewahrungspflichten erforderlich ist, anschließend werden sie gelöscht.</p>
-    <h3>5. Ihre Rechte</h3>
-    <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Außerdem besteht ein Beschwerderecht bei einer Datenschutzaufsichtsbehörde. Zur Ausübung Ihrer Rechte genügt eine E-Mail an <a href="mailto:egashi40@mail.grokbot.com">egashi40@mail.grokbot.com</a>.</p>
-    <h3>6. Pflicht zur Bereitstellung</h3>
-    <p>Ohne Name und E-Mail-Adresse können wir Ihre Anfrage nicht beantworten.</p>
+    <p>Diese Website wird über GitHub Pages bereitgestellt. Beim Aufruf können technisch notwendige Server-Logdaten (z.&nbsp;B. IP-Adresse, Zeitpunkt, aufgerufene Seite, User-Agent) durch den Hostinganbieter verarbeitet werden. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO.</p>
+    <h3>3. Schriftarten und 3D-Bibliothek</h3>
+    <p>Zur Darstellung werden Schriftarten von Google Fonts und die Three.js-Bibliothek über jsDelivr geladen. Dabei kann Ihre IP-Adresse an diese Anbieter übermittelt werden. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (technisch einheitliche Darstellung).</p>
+    <h3>4. Kontakt per E-Mail und Stripe</h3>
+    <p>Wenn Sie uns per E-Mail oder über das Anfrageformular kontaktieren, verarbeiten wir Name, E-Mail-Adresse, gewähltes Set und Nachrichteninhalt zur Bearbeitung der Anfrage. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO. Das Formular öffnet Ihr lokales E-Mail-Programm.</p>
+    <p>Beim Kauf über einen Stripe-Zahlungslink werden Sie zu Stripe weitergeleitet. Die Zahlungsabwicklung erfolgt durch Stripe nach dessen Datenschutzhinweisen.</p>
+    <h3>5. Speicherdauer</h3>
+    <p>Anfragedaten speichern wir, solange dies zur Bearbeitung und für gesetzliche Aufbewahrungspflichten erforderlich ist.</p>
+    <h3>6. Ihre Rechte</h3>
+    <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie ein Beschwerderecht bei einer Datenschutzaufsichtsbehörde. Kontakt: <a href="mailto:egashi40@mail.grokbot.com">egashi40@mail.grokbot.com</a>.</p>
   </template>
 
   <template id="tpl-widerruf">
@@ -841,17 +1297,17 @@
     <h3>2. Geltungsbereich</h3>
     <p>Diese AGB gelten für Anfragen, Vorbestellungen und Kaufverträge über PlatzWunder 3D Vakuum-Aufbewahrungsbeutel, die über diese Website angebahnt werden.</p>
     <h3>3. Angebot und Vertragsschluss</h3>
-    <p>Die Darstellung der Sets auf dieser Website ist unverbindlich und stellt kein rechtlich bindendes Angebot dar. Mit dem Absenden einer Anfrage oder Vorbestellung per E-Mail geben Sie noch keine verbindliche Bestellung mit Zahlungspflicht ab. Ein Kaufvertrag über eine E-Mail-Anfrage kommt erst zustande, wenn wir Ihre Bestellung per E-Mail ausdrücklich bestätigen. Das 6er-Set kann über den hinterlegten Stripe-Zahlungslink direkt gekauft werden; die Zahlung erfolgt auf der Stripe-Checkout-Seite.</p>
+    <p>Die Darstellung der Sets ist unverbindlich. Mit dem Absenden einer Anfrage per E-Mail geben Sie noch keine verbindliche Bestellung mit Zahlungspflicht ab. Ein Kaufvertrag über eine E-Mail-Anfrage kommt erst mit ausdrücklicher Bestätigung zustande. Das 6er-Set kann über den hinterlegten Stripe-Zahlungslink direkt gekauft werden.</p>
     <h3>4. Preise und Zahlung</h3>
-    <p>Alle Set-Preise sind Endpreise und enthalten die gesetzliche Mehrwertsteuer von 19&nbsp;%:</p>
+    <p>Alle Set-Preise sind Endpreise und enthalten 19&nbsp;% MwSt.:</p>
     <ul>
       <li>6er-Set (Starter): 29,90&nbsp;€</li>
       <li>12er-Set (Bestseller): 49,90&nbsp;€</li>
       <li>18er-Set (Familien-Set): 69,90&nbsp;€</li>
     </ul>
-    <p>Beim Direktkauf des 6er-Sets erfolgt die Zahlung über Stripe. Für Sets ohne Zahlungslink wird die Zahlungsart in der Auftragsbestätigung mitgeteilt. Versandkosten, soweit sie anfallen, werden vor Vertragsschluss ausgewiesen.</p>
+    <p>Beim Direktkauf erfolgt die Zahlung über Stripe. Für Sets ohne Zahlungslink wird die Zahlungsart in der Auftragsbestätigung mitgeteilt.</p>
     <h3>5. Lieferung</h3>
-    <p>Die Lieferung erfolgt innerhalb Deutschlands und der EU in der Regel innerhalb von 2–5 Werktagen nach Auftragsbestätigung und Zahlungseingang, sofern nichts anderes vereinbart ist. Beim 12er-Set und 18er-Set ist der Versand innerhalb Deutschlands kostenlos.</p>
+    <p>Die Lieferung innerhalb Deutschlands erfolgt in 3–5 Werktagen mit DHL-Sendungsverfolgung, sofern nichts anderes vereinbart ist. Beim 12er-Set und 18er-Set ist der Versand innerhalb Deutschlands kostenlos.</p>
     <h3>6. Widerrufsrecht</h3>
     <p>Verbrauchern steht ein gesetzliches Widerrufsrecht von 14 Tagen zu. Einzelheiten enthält die Widerrufsbelehrung.</p>
     <h3>7. Gewährleistung</h3>
@@ -859,13 +1315,15 @@
     <h3>8. Kundenservice</h3>
     <p>Fragen zu Bestellung, Lieferung und Rückgabe: <a href="mailto:egashi40@mail.grokbot.com">egashi40@mail.grokbot.com</a></p>
     <h3>9. Schlussbestimmungen</h3>
-    <p>Es gilt das Recht der Bundesrepublik Deutschland unter Ausschluss des UN-Kaufrechts. Zwingende Verbraucherschutzvorschriften des Staates, in dem Sie Ihren gewöhnlichen Aufenthalt haben, bleiben unberührt.</p>
+    <p>Es gilt das Recht der Bundesrepublik Deutschland unter Ausschluss des UN-Kaufrechts. Zwingende Verbraucherschutzvorschriften des Staates Ihres gewöhnlichen Aufenthalts bleiben unberührt.</p>
   </template>
 
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js" defer></script>
   <script>
-    (function () {
-      var STRIPE_LINKS = { set6: "https://buy.stripe.com/fZu6oA0Kc94z5xP29keAg00", set12: "", set18: "" };
+    const STRIPE_LINKS = { set6: "https://buy.stripe.com/fZu6oA0Kc94z5xP29keAg00", set12: "", set18: "" };
 
+    (function () {
+      var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       var sets = {
         starter: {
           label: "6er-Set (Starter)",
@@ -874,7 +1332,7 @@
           shipping: "Versandkosten werden vor dem Kauf bestätigt",
           stripeKey: "set6",
           buyLabel: "Jetzt kaufen – 29,90 €",
-          inquiryLabel: "Jetzt anfragen / Vorbestellen"
+          inquiryLabel: "Jetzt reservieren"
         },
         bestseller: {
           label: "12er-Set (Bestseller)",
@@ -883,7 +1341,7 @@
           shipping: "kostenloser Versand in DE",
           stripeKey: "set12",
           buyLabel: "Jetzt kaufen – 49,90 €",
-          inquiryLabel: "Jetzt anfragen / Vorbestellen"
+          inquiryLabel: "Jetzt reservieren"
         },
         familie: {
           label: "18er-Set (Familien-Set)",
@@ -892,7 +1350,7 @@
           shipping: "kostenloser Versand in DE",
           stripeKey: "set18",
           buyLabel: "Jetzt kaufen – 69,90 €",
-          inquiryLabel: "Jetzt anfragen / Vorbestellen"
+          inquiryLabel: "Jetzt reservieren"
         }
       };
 
@@ -1025,11 +1483,11 @@
           return;
         }
 
-        var subject = "PlatzWunder Anfrage: " + s.label;
+        var subject = "PlatzWunder Reservierung: " + s.label;
         var body = [
           "Guten Tag,",
           "",
-          "ich möchte folgendes Set anfragen / vorbestellen:",
+          "ich möchte folgendes Set reservieren / bestellen:",
           s.label + " – " + s.price + " inkl. 19 % MwSt.",
           "Inhalt: " + s.detail,
           "Versand: " + s.shipping,
@@ -1049,6 +1507,502 @@
         window.location.href = "mailto:egashi40@mail.grokbot.com?subject=" +
           encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
       });
+
+      function revealIfVisible(el) {
+        var rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight * 0.92 && rect.bottom > 40) {
+          el.classList.add("in");
+          el.classList.remove("pending");
+        }
+      }
+      if (!reduceMotion && "IntersectionObserver" in window) {
+        document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("pending"); });
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("in");
+              entry.target.classList.remove("pending");
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: "0px 0px -4% 0px" });
+        document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
+        window.addEventListener("scroll", function () {
+          document.querySelectorAll(".reveal.pending").forEach(revealIfVisible);
+        }, { passive: true });
+        window.setTimeout(function () {
+          document.querySelectorAll(".reveal.pending").forEach(revealIfVisible);
+        }, 400);
+      } else {
+        document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("in"); });
+      }
+
+      document.querySelectorAll(".price-card").forEach(function (card) {
+        if (reduceMotion) return;
+        card.addEventListener("pointermove", function (event) {
+          var rect = card.getBoundingClientRect();
+          var x = (event.clientX - rect.left) / rect.width;
+          var y = (event.clientY - rect.top) / rect.height;
+          var rx = (0.5 - y) * 10;
+          var ry = (x - 0.5) * 12;
+          card.style.transform = "rotateX(" + rx.toFixed(2) + "deg) rotateY(" + ry.toFixed(2) + "deg)";
+          card.style.setProperty("--mx", (x * 100).toFixed(1) + "%");
+          card.style.setProperty("--my", (y * 100).toFixed(1) + "%");
+        });
+        card.addEventListener("pointerleave", function () {
+          card.style.transform = "";
+        });
+      });
+
+      var compareSlider = document.getElementById("compare-slider");
+      var compareBefore = document.getElementById("compare-before");
+      var compareHandle = document.getElementById("compare-handle");
+      function setCompare(value) {
+        var v = Math.max(0, Math.min(100, Number(value)));
+        compareBefore.style.clipPath = "inset(0 " + (100 - v) + "% 0 0)";
+        compareHandle.style.left = v + "%";
+        compareSlider.value = String(v);
+      }
+      compareSlider.addEventListener("input", function () { setCompare(compareSlider.value); });
+      setCompare(50);
+
+      var suitcaseMarkup = {
+        before: '<div class="suitcase"><div class="bay" style="min-height:180px"><div class="bulk tall"></div><div class="bulk tall"></div><div class="bulk"></div><div class="bulk tall"></div></div></div>',
+        after: '<div class="suitcase"><div class="bay" style="min-height:180px"><div class="slim"></div><div class="slim"></div><div class="slim"></div><div class="slim"></div><div class="slim"></div><div class="slim"></div></div></div>'
+      };
+      var wardrobeMarkup = {
+        before: document.getElementById("before-wardrobe").outerHTML,
+        after: document.getElementById("after-wardrobe").outerHTML
+      };
+      document.querySelectorAll("[data-compare-mode]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var mode = btn.getAttribute("data-compare-mode");
+          document.querySelectorAll("[data-compare-mode]").forEach(function (other) {
+            var on = other === btn;
+            other.setAttribute("aria-pressed", on ? "true" : "false");
+            other.classList.toggle("btn-primary", on);
+            other.classList.toggle("btn-ghost", !on);
+          });
+          var beforeHost = document.getElementById("compare-before");
+          var afterHost = document.getElementById("compare-after");
+          var labelB = beforeHost.querySelector(".scene-label");
+          var labelA = afterHost.querySelector(".scene-label");
+          if (mode === "koffer") {
+            beforeHost.innerHTML = "";
+            afterHost.innerHTML = "";
+            beforeHost.appendChild(labelB);
+            afterHost.appendChild(labelA);
+            beforeHost.insertAdjacentHTML("beforeend", suitcaseMarkup.before);
+            afterHost.insertAdjacentHTML("beforeend", suitcaseMarkup.after);
+            labelB.textContent = "Vorher";
+            labelA.textContent = "Nachher";
+          } else {
+            beforeHost.innerHTML = "";
+            afterHost.innerHTML = "";
+            beforeHost.appendChild(labelB);
+            afterHost.appendChild(labelA);
+            beforeHost.insertAdjacentHTML("beforeend", wardrobeMarkup.before);
+            afterHost.insertAdjacentHTML("beforeend", wardrobeMarkup.after);
+            labelB.textContent = "Vorher";
+            labelA.textContent = "Nachher";
+          }
+        });
+      });
+
+      var compress = 0;
+      var compressTarget = 0;
+      var userTouchedCompress = false;
+      var slider = document.getElementById("compress-slider");
+      var toggle = document.getElementById("compress-toggle");
+      var telVolume = document.getElementById("tel-volume");
+      var telSpace = document.getElementById("tel-space");
+      var cssBag = document.getElementById("css-bag");
+      var stage = document.getElementById("kompression");
+
+      function volumeFromCompress(t) {
+        return Math.round(100 - t * 80);
+      }
+      var sliderActive = false;
+      function updateTelemetry(t, syncSlider) {
+        var vol = volumeFromCompress(t);
+        var saved = 100 - vol;
+        telVolume.innerHTML = "−" + saved + "&nbsp;%";
+        telSpace.textContent = t > 0.92 ? "4×" : (t < 0.08 ? "1×" : (1 + t * 3).toFixed(1).replace(".", ",") + "×");
+        if (syncSlider && !sliderActive) slider.value = String(Math.round(t * 100));
+        toggle.textContent = t > 0.5 ? "Auffalten" : "Komprimieren";
+        if (cssBag) cssBag.style.transform = "rotateX(12deg) rotateY(-18deg) scaleY(" + (1 - t * 0.8).toFixed(3) + ")";
+        stage.setAttribute("data-compress", String(Math.round(t * 100)));
+      }
+      function setCompressTarget(value, fromUser) {
+        compressTarget = Math.max(0, Math.min(1, value));
+        if (fromUser) {
+          userTouchedCompress = true;
+          compress = compressTarget;
+        }
+        if (reduceMotion || fromUser) updateTelemetry(compress, !fromUser);
+      }
+      slider.addEventListener("pointerdown", function () { sliderActive = true; });
+      slider.addEventListener("pointerup", function () { sliderActive = false; });
+      slider.addEventListener("input", function () {
+        setCompressTarget(Number(slider.value) / 100, true);
+      });
+      toggle.addEventListener("click", function () {
+        setCompressTarget(compressTarget > 0.5 ? 0 : 1, true);
+      });
+      updateTelemetry(0, true);
+
+      function enableFallback() {
+        stage.classList.add("is-fallback");
+        stage.setAttribute("data-webgl", "fallback");
+      }
+
+      function hasWebGL() {
+        try {
+          var c = document.createElement("canvas");
+          return !!(window.WebGLRenderingContext && (c.getContext("webgl") || c.getContext("experimental-webgl")));
+        } catch (err) {
+          return false;
+        }
+      }
+
+      function startHero() {
+        if (!window.THREE || !hasWebGL()) {
+          enableFallback();
+          return;
+        }
+
+        var canvas = document.getElementById("hero-canvas");
+        var renderer;
+        try {
+          renderer = new THREE.WebGLRenderer({
+            canvas: canvas,
+            antialias: window.innerWidth > 760,
+            alpha: true,
+            powerPreference: "high-performance",
+            preserveDrawingBuffer: true
+          });
+        } catch (err) {
+          enableFallback();
+          return;
+        }
+        if (!renderer.getContext()) {
+          enableFallback();
+          return;
+        }
+
+        var scene = new THREE.Scene();
+        var camera = new THREE.PerspectiveCamera(32, 1, 0.1, 40);
+        camera.position.set(0.08, 0.1, 6.15);
+
+        var mobile = window.innerWidth < 760;
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, mobile ? 1.5 : 2));
+        renderer.outputColorSpace = THREE.SRGBColorSpace;
+        renderer.toneMapping = THREE.ACESFilmicToneMapping;
+        renderer.toneMappingExposure = 1.08;
+
+        scene.add(new THREE.HemisphereLight(0xf7f5f0, 0x1a1d28, 0.55));
+        scene.add(new THREE.AmbientLight(0xf7f5f0, 0.22));
+        var key = new THREE.DirectionalLight(0xfff1d6, 1.55);
+        key.position.set(2.6, 3.4, 3.6);
+        scene.add(key);
+        var fill = new THREE.DirectionalLight(0x9eb0d0, 0.55);
+        fill.position.set(-3.2, 0.8, 1.6);
+        scene.add(fill);
+        var rim = new THREE.PointLight(0xd6b882, 1.6, 14);
+        rim.position.set(-1.8, 1.6, -2.4);
+        scene.add(rim);
+        var spec = new THREE.PointLight(0xffffff, 0.7, 10);
+        spec.position.set(1.4, 1.8, 2.6);
+        scene.add(spec);
+
+        var root = new THREE.Group();
+        scene.add(root);
+        var bagGroup = new THREE.Group();
+        root.add(bagGroup);
+
+        function roundedRectShape(w, h, r) {
+          var s = new THREE.Shape();
+          var x = -w / 2, y = -h / 2;
+          s.moveTo(x + r, y);
+          s.lineTo(x + w - r, y);
+          s.quadraticCurveTo(x + w, y, x + w, y + r);
+          s.lineTo(x + w, y + h - r);
+          s.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+          s.lineTo(x + r, y + h);
+          s.quadraticCurveTo(x, y + h, x, y + h - r);
+          s.lineTo(x, y + r);
+          s.quadraticCurveTo(x, y, x + r, y);
+          return s;
+        }
+
+        var bagGeo = new THREE.ExtrudeGeometry(roundedRectShape(2.28, 2.62, 0.26), {
+          depth: 0.34,
+          bevelEnabled: true,
+          bevelThickness: 0.045,
+          bevelSize: 0.045,
+          bevelSegments: 4,
+          curveSegments: 12
+        });
+        bagGeo.center();
+        var bagMat = new THREE.MeshPhysicalMaterial({
+          color: 0xd7e0ea,
+          metalness: 0.02,
+          roughness: 0.16,
+          transparent: true,
+          opacity: 0.34,
+          clearcoat: 0.85,
+          clearcoatRoughness: 0.18,
+          side: THREE.DoubleSide,
+          depthWrite: false
+        });
+        var bag = new THREE.Mesh(bagGeo, bagMat);
+        bag.renderOrder = 2;
+        bagGroup.add(bag);
+
+        var innerGlow = new THREE.Mesh(
+          new THREE.ExtrudeGeometry(roundedRectShape(2.05, 2.38, 0.2), {
+            depth: 0.08,
+            bevelEnabled: false,
+            curveSegments: 8
+          }),
+          new THREE.MeshBasicMaterial({
+            color: 0xf2dfb6,
+            transparent: true,
+            opacity: 0.05,
+            depthWrite: false
+          })
+        );
+        innerGlow.geometry.center();
+        bagGroup.add(innerGlow);
+
+        var garmentColors = [0xf0e2cc, 0xc9b496, 0x6f655c, 0xe7d7bf, 0xa89074];
+        var garments = new THREE.Group();
+        garmentColors.forEach(function (color, i) {
+          var g = new THREE.Mesh(
+            new THREE.BoxGeometry(1.68, 0.26, 0.18, 1, 1, 1),
+            new THREE.MeshStandardMaterial({ color: color, roughness: 0.82, metalness: 0.02 })
+          );
+          g.position.set((i % 2 === 0 ? -0.04 : 0.05), -0.76 + i * 0.33, 0.01);
+          g.rotation.z = (i - 2) * 0.018;
+          g.rotation.y = (i % 2 === 0 ? -0.03 : 0.04);
+          var crease = new THREE.Mesh(
+            new THREE.BoxGeometry(1.5, 0.018, 0.185),
+            new THREE.MeshStandardMaterial({ color: 0x000000, roughness: 1, transparent: true, opacity: 0.12 })
+          );
+          crease.position.y = 0.04;
+          g.add(crease);
+          garments.add(g);
+        });
+        bagGroup.add(garments);
+
+        var gold = new THREE.MeshStandardMaterial({
+          color: 0xe0c48a,
+          metalness: 0.95,
+          roughness: 0.22,
+          emissive: 0x3a2c14,
+          emissiveIntensity: 0.18
+        });
+        var zipA = new THREE.Mesh(new THREE.BoxGeometry(1.88, 0.038, 0.045), gold);
+        var zipB = new THREE.Mesh(new THREE.BoxGeometry(1.88, 0.038, 0.045), gold);
+        zipA.position.set(0, 1.16, 0.22);
+        zipB.position.set(0, 1.09, 0.22);
+        bagGroup.add(zipA, zipB);
+        for (var t = 0; t < 22; t++) {
+          var tooth = new THREE.Mesh(new THREE.BoxGeometry(0.028, 0.022, 0.028), gold);
+          tooth.position.set(-0.9 + t * 0.086, 1.125, 0.25);
+          bagGroup.add(tooth);
+        }
+        var pull = new THREE.Mesh(new THREE.BoxGeometry(0.07, 0.14, 0.04), gold);
+        pull.position.set(0.86, 1.02, 0.26);
+        bagGroup.add(pull);
+
+        var valveRing = new THREE.Mesh(new THREE.TorusGeometry(0.17, 0.032, 12, 28), gold);
+        valveRing.position.set(0, -0.12, 0.24);
+        bagGroup.add(valveRing);
+        var valveCore = new THREE.Mesh(
+          new THREE.CylinderGeometry(0.1, 0.11, 0.06, 24),
+          new THREE.MeshStandardMaterial({ color: 0x161920, metalness: 0.55, roughness: 0.28 })
+        );
+        valveCore.rotation.x = Math.PI / 2;
+        valveCore.position.set(0, -0.12, 0.25);
+        bagGroup.add(valveCore);
+        var valveCap = new THREE.Mesh(
+          new THREE.CircleGeometry(0.045, 16),
+          new THREE.MeshStandardMaterial({ color: 0xd6b882, metalness: 0.8, roughness: 0.3 })
+        );
+        valveCap.position.set(0, -0.12, 0.285);
+        bagGroup.add(valveCap);
+
+        var floor = new THREE.Mesh(
+          new THREE.CircleGeometry(1.7, 40),
+          new THREE.MeshBasicMaterial({ color: 0x000000, transparent: true, opacity: 0.28 })
+        );
+        floor.rotation.x = -Math.PI / 2;
+        floor.position.y = -1.55;
+        root.add(floor);
+
+        var dustCount = mobile ? 40 : 90;
+        var dustPos = new Float32Array(dustCount * 3);
+        for (var d = 0; d < dustCount; d++) {
+          dustPos[d * 3] = (Math.random() - 0.5) * 5.2;
+          dustPos[d * 3 + 1] = (Math.random() - 0.5) * 3.6;
+          dustPos[d * 3 + 2] = (Math.random() - 0.5) * 3.2;
+        }
+        var dustGeo = new THREE.BufferGeometry();
+        dustGeo.setAttribute("position", new THREE.BufferAttribute(dustPos, 3));
+        var dust = new THREE.Points(dustGeo, new THREE.PointsMaterial({
+          color: 0xf2dfb6,
+          size: 0.025,
+          transparent: true,
+          opacity: 0.45,
+          depthWrite: false
+        }));
+        scene.add(dust);
+
+        var airCount = mobile ? 24 : 48;
+        var airPos = new Float32Array(airCount * 3);
+        var airGeo = new THREE.BufferGeometry();
+        airGeo.setAttribute("position", new THREE.BufferAttribute(airPos, 3));
+        var air = new THREE.Points(airGeo, new THREE.PointsMaterial({
+          color: 0xf7f5f0,
+          size: 0.035,
+          transparent: true,
+          opacity: 0,
+          depthWrite: false
+        }));
+        bagGroup.add(air);
+        var airLife = new Float32Array(airCount);
+
+        function resize() {
+          var w = canvas.clientWidth || stage.clientWidth;
+          var h = canvas.clientHeight || (window.innerWidth < 760 ? 360 : 460);
+          renderer.setSize(w, h, false);
+          camera.aspect = w / h;
+          camera.updateProjectionMatrix();
+        }
+        resize();
+        window.addEventListener("resize", resize);
+
+        var dragging = false;
+        var lastX = 0, lastY = 0;
+        var rotX = 0.08, rotY = -0.42;
+        var targetRotX = rotX, targetRotY = rotY;
+        canvas.addEventListener("pointerdown", function (event) {
+          dragging = true;
+          lastX = event.clientX;
+          lastY = event.clientY;
+          canvas.setPointerCapture(event.pointerId);
+        });
+        canvas.addEventListener("pointermove", function (event) {
+          if (!dragging) return;
+          targetRotY += (event.clientX - lastX) * 0.008;
+          targetRotX += (event.clientY - lastY) * 0.006;
+          targetRotX = Math.max(-0.45, Math.min(0.55, targetRotX));
+          lastX = event.clientX;
+          lastY = event.clientY;
+        });
+        function endDrag() { dragging = false; }
+        canvas.addEventListener("pointerup", endDrag);
+        canvas.addEventListener("pointercancel", endDrag);
+
+        var clock = new THREE.Clock();
+        var previewStart = reduceMotion ? -1 : 2.4;
+        var previewDone = reduceMotion;
+
+        function spawnAir() {
+          for (var i = 0; i < airCount; i++) {
+            if (airLife[i] > 0) continue;
+            airLife[i] = 0.7 + Math.random() * 0.5;
+            airPos[i * 3] = 0.05 + (Math.random() - 0.5) * 0.08;
+            airPos[i * 3 + 1] = -0.12;
+            airPos[i * 3 + 2] = 0.3;
+            break;
+          }
+        }
+
+        function applyCompression(t) {
+          var y = 1 - t * 0.8;
+          bagGroup.scale.set(1 + t * 0.04, y, 1 - t * 0.18);
+          garments.children.forEach(function (g, i) {
+            g.position.y = (-0.76 + i * 0.33) * (1 - t * 0.55);
+            g.scale.y = 1 - t * 0.45;
+          });
+          floor.scale.setScalar(1 + t * 0.08);
+          floor.material.opacity = 0.22 + t * 0.12;
+        }
+
+        function tick() {
+          requestAnimationFrame(tick);
+          if (document.hidden) return;
+          var dt = Math.min(clock.getDelta(), 0.05);
+          var time = clock.elapsedTime;
+
+          if (!previewDone && previewStart >= 0) {
+            if (userTouchedCompress) previewDone = true;
+            else if (time > previewStart && time < previewStart + 2.4) {
+              compressTarget = (time - previewStart) / 2.4;
+            } else if (time >= previewStart + 2.4 && time < previewStart + 3.6) {
+              compressTarget = 1;
+            } else if (time >= previewStart + 3.6 && time < previewStart + 5.4) {
+              compressTarget = 1 - (time - previewStart - 3.6) / 1.8 * 0.55;
+            } else if (time >= previewStart + 5.4) {
+              compressTarget = 0.45;
+              previewDone = true;
+            }
+          }
+
+          compress += (compressTarget - compress) * (reduceMotion || userTouchedCompress ? 1 : 0.12);
+          applyCompression(compress);
+          updateTelemetry(compress, true);
+
+          if (!reduceMotion && compress > 0.12 && compressTarget >= compress - 0.01) {
+            if (Math.random() < 0.35) spawnAir();
+          }
+          var anyAir = false;
+          for (var i = 0; i < airCount; i++) {
+            if (airLife[i] <= 0) {
+              airPos[i * 3 + 1] = -10;
+              continue;
+            }
+            anyAir = true;
+            airLife[i] -= dt;
+            airPos[i * 3] += dt * 0.18;
+            airPos[i * 3 + 1] += dt * 0.42;
+            airPos[i * 3 + 2] += dt * 0.08;
+          }
+          air.material.opacity = anyAir ? 0.7 : 0;
+          airGeo.attributes.position.needsUpdate = true;
+
+          if (!reduceMotion && !dragging) targetRotY += dt * 0.12;
+          rotX += (targetRotX - rotX) * 0.08;
+          rotY += (targetRotY - rotY) * 0.08;
+          root.rotation.x = rotX;
+          root.rotation.y = rotY;
+          root.position.y = reduceMotion ? 0 : Math.sin(time * 0.9) * 0.05;
+
+          if (!reduceMotion) {
+            dust.rotation.y += dt * 0.03;
+            var positions = dust.geometry.attributes.position.array;
+            for (var p = 0; p < dustCount; p++) {
+              positions[p * 3 + 1] += Math.sin(time + p) * 0.0008;
+            }
+            dust.geometry.attributes.position.needsUpdate = true;
+          }
+
+          renderer.render(scene, camera);
+        }
+
+        stage.setAttribute("data-webgl", "ready");
+        stage.setAttribute("data-three", THREE.REVISION);
+        tick();
+      }
+
+      function boot3d() {
+        if (window.THREE) startHero();
+        else enableFallback();
+      }
+      if (document.readyState === "complete") boot3d();
+      else window.addEventListener("load", boot3d);
     })();
   </script>
 </body>
