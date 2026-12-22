@@ -266,7 +266,7 @@
       border-radius: 24px;
       padding: 20px;
       display: grid;
-      grid-template-rows: 28px auto auto auto 1fr auto;
+      grid-template-rows: 28px auto auto auto 1fr auto auto;
       gap: 10px;
       cursor: pointer;
       text-align: left;
@@ -286,6 +286,10 @@
       color: var(--sage);
     }
     .price-card[aria-pressed="true"] .pick { color: var(--forest); }
+    .price-card .set-cta {
+      width: 100%;
+      margin-top: 4px;
+    }
     .price-card.best {
       background: linear-gradient(180deg, #f7fbf8, #fff);
     }
@@ -466,7 +470,7 @@
         <a href="#versand">Versand &amp; Rückgabe</a>
         <a href="#faq">FAQ</a>
       </nav>
-      <button class="btn btn-primary" type="button" data-open-inquiry>Jetzt anfragen</button>
+      <a class="btn btn-primary" href="#anfrage" data-checkout-cta>Jetzt anfragen</a>
     </div>
   </header>
 
@@ -479,7 +483,7 @@
           <p class="lead">PlatzWunder 3D Vakuum-Aufbewahrungsbeutel mit No-Pump Roll-System: luftdicht, staub- und feuchtigkeitsgeschützt und wiederverwendbar für Winterjacken, Bettwäsche und Pullover.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#sets">Sets &amp; Preise ansehen</a>
-            <button class="btn btn-ghost" type="button" data-open-inquiry>Jetzt anfragen / Vorbestellen</button>
+            <a class="btn btn-ghost" href="#anfrage" data-checkout-cta>Jetzt anfragen / Vorbestellen</a>
           </div>
           <div class="hero-meta">
             <span>Preise inkl. 19&nbsp;% MwSt.</span>
@@ -593,21 +597,22 @@
       <div class="wrap">
         <div class="section-head">
           <h2>Transparente Sets, faire Preise</h2>
-          <p>Alle Preise verstehen sich inklusive 19&nbsp;% MwSt. Wählen Sie ein Set und senden Sie eine unverbindliche Anfrage oder Vorbestellung per E-Mail.</p>
+          <p>Alle Preise verstehen sich inklusive 19&nbsp;% MwSt. Das 6er-Set können Sie direkt über Stripe kaufen. Für das 12er- und 18er-Set senden Sie vorerst eine unverbindliche Anfrage oder Vorbestellung per E-Mail.</p>
         </div>
         <div class="price-grid" role="group" aria-label="Set-Auswahl">
-          <button class="price-card" type="button" data-set="starter" aria-pressed="false">
+          <article class="price-card" data-set="starter" aria-pressed="false">
             <span class="badge soft">Starter</span>
             <h3>6er-Set</h3>
             <p class="price">29,90&nbsp;€ <small>inkl. MwSt.</small></p>
             <p class="vat">2× M 50×70 cm · 2× L 60×80 cm · 2× XL 80×100 cm</p>
             <ul class="set-contents">
               <li>Ideal zum Ausprobieren</li>
-              <li>Versandkosten werden in der Anfrage bestätigt</li>
+              <li>Direktkauf über Stripe</li>
             </ul>
             <span class="pick">Set auswählen</span>
-          </button>
-          <button class="price-card best" type="button" data-set="bestseller" aria-pressed="true">
+            <a class="btn btn-primary set-cta" data-set-cta="starter" href="https://buy.stripe.com/fZu6oA0Kc94z5xP29keAg00" target="_blank" rel="noopener noreferrer">Jetzt kaufen – 29,90&nbsp;€</a>
+          </article>
+          <article class="price-card best" data-set="bestseller" aria-pressed="true">
             <span class="badge">Bestseller</span>
             <h3>12er-Set</h3>
             <p class="price">49,90&nbsp;€ <small>inkl. MwSt.</small></p>
@@ -617,8 +622,9 @@
               <li>Kostenloser Versand in DE</li>
             </ul>
             <span class="pick">Ausgewählt</span>
-          </button>
-          <button class="price-card" type="button" data-set="familie" aria-pressed="false">
+            <a class="btn btn-primary set-cta" data-set-cta="bestseller" href="#anfrage">Jetzt anfragen / Vorbestellen</a>
+          </article>
+          <article class="price-card" data-set="familie" aria-pressed="false">
             <span class="badge soft">Familien-Set</span>
             <h3>18er-Set</h3>
             <p class="price">69,90&nbsp;€ <small>inkl. MwSt.</small></p>
@@ -628,11 +634,12 @@
               <li>Kostenloser Versand in DE</li>
             </ul>
             <span class="pick">Set auswählen</span>
-          </button>
+            <a class="btn btn-primary set-cta" data-set-cta="familie" href="#anfrage">Jetzt anfragen / Vorbestellen</a>
+          </article>
         </div>
         <p class="selected-note" id="selected-note">Ausgewählt: 12er-Set (Bestseller) – 49,90&nbsp;€ inkl. 19&nbsp;% MwSt., kostenloser Versand in DE.</p>
         <div class="hero-actions" style="margin-top:16px">
-          <button class="btn btn-primary" type="button" data-open-inquiry>Jetzt anfragen / Vorbestellen</button>
+          <a class="btn btn-primary" href="#anfrage" data-checkout-cta>Jetzt anfragen / Vorbestellen</a>
         </div>
       </div>
     </section>
@@ -677,7 +684,7 @@
           </details>
           <details class="faq">
             <summary>Wie bestelle ich?</summary>
-            <p>Wählen Sie ein Set und öffnen Sie „Jetzt anfragen / Vorbestellen“. Es öffnet sich Ihr E-Mail-Programm mit einer vorbereiteten Nachricht an den Kundenservice. Es gibt auf dieser Seite keine Kartenzahlung.</p>
+            <p>Das 6er-Set kaufen Sie über den Stripe-Zahlungslink. Für das 12er- und 18er-Set öffnen Sie „Jetzt anfragen / Vorbestellen“; es öffnet sich Ihr E-Mail-Programm mit einer vorbereiteten Nachricht an den Kundenservice.</p>
           </details>
           <details class="faq">
             <summary>Sind die Preise Endpreise?</summary>
@@ -710,7 +717,7 @@
 
   <div class="mobile-cta">
     <a class="btn btn-ghost" href="#sets">Sets</a>
-    <button class="btn btn-primary" type="button" data-open-inquiry>Jetzt anfragen</button>
+    <a class="btn btn-primary" href="#anfrage" data-checkout-cta>Jetzt anfragen</a>
   </div>
 
   <dialog id="inquiry-dialog" aria-labelledby="inquiry-title">
@@ -718,7 +725,7 @@
       <div class="dialog-head">
         <div>
           <h2 id="inquiry-title">Jetzt anfragen / Vorbestellen</h2>
-          <p class="hint">Keine Kartenzahlung auf dieser Seite. Ihre Anfrage öffnet eine E-Mail an den Kundenservice.</p>
+          <p class="hint">Ihre Anfrage öffnet eine E-Mail an den Kundenservice. Das 6er-Set können Sie alternativ direkt über Stripe kaufen.</p>
         </div>
         <button class="icon-close" type="button" data-close-dialog aria-label="Schließen">×</button>
       </div>
@@ -777,7 +784,7 @@
     <h3>Verantwortlich für den Inhalt</h3>
     <p>Endrit Gashi, Deutschland</p>
     <h3>Hinweis</h3>
-    <p>Diese Website dient der Information und der unverbindlichen Anfrage bzw. Vorbestellung. Ein Vertrag kommt erst mit unserer ausdrücklichen Auftragsbestätigung per E-Mail zustande.</p>
+    <p>Diese Website dient der Information, dem Direktkauf des 6er-Sets über Stripe sowie der unverbindlichen Anfrage bzw. Vorbestellung für weitere Sets. Bei einer E-Mail-Anfrage kommt ein Vertrag erst mit unserer ausdrücklichen Auftragsbestätigung zustande.</p>
   </template>
 
   <template id="tpl-datenschutz">
@@ -788,6 +795,7 @@
     <p>Diese Website wird über GitHub Pages bereitgestellt. Beim Aufruf können technisch notwendige Server-Logdaten (z.&nbsp;B. IP-Adresse, Zeitpunkt, aufgerufene Seite, User-Agent) durch den Hostinganbieter verarbeitet werden. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einem sicheren, funktionsfähigen Angebot).</p>
     <h3>3. Kontakt per E-Mail</h3>
     <p>Wenn Sie uns per E-Mail oder über das Anfrageformular kontaktieren, verarbeiten wir die von Ihnen mitgeteilten Daten (Name, E-Mail-Adresse, gewähltes Set, Nachrichteninhalt) zur Bearbeitung der Anfrage. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (vorvertragliche Maßnahmen) bzw. Art. 6 Abs. 1 lit. f DSGVO. Das Formular öffnet Ihr lokales E-Mail-Programm; die Nachricht wird erst versendet, wenn Sie sie dort absenden.</p>
+    <p>Wenn Sie ein Set über einen Stripe-Zahlungslink kaufen, werden Sie zu Stripe weitergeleitet. Die Zahlungsabwicklung erfolgt durch Stripe. Dabei gelten die Datenschutzhinweise von Stripe.</p>
     <h3>4. Speicherdauer</h3>
     <p>Anfragedaten speichern wir, solange dies zur Bearbeitung und für gesetzliche Aufbewahrungspflichten erforderlich ist, anschließend werden sie gelöscht.</p>
     <h3>5. Ihre Rechte</h3>
@@ -833,7 +841,7 @@
     <h3>2. Geltungsbereich</h3>
     <p>Diese AGB gelten für Anfragen, Vorbestellungen und Kaufverträge über PlatzWunder 3D Vakuum-Aufbewahrungsbeutel, die über diese Website angebahnt werden.</p>
     <h3>3. Angebot und Vertragsschluss</h3>
-    <p>Die Darstellung der Sets auf dieser Website ist unverbindlich und stellt kein rechtlich bindendes Angebot dar. Mit dem Absenden einer Anfrage oder Vorbestellung per E-Mail geben Sie noch keine verbindliche Bestellung mit Zahlungspflicht ab. Ein Kaufvertrag kommt erst zustande, wenn wir Ihre Bestellung per E-Mail ausdrücklich bestätigen. Auf dieser Website findet keine Kartenzahlung statt.</p>
+    <p>Die Darstellung der Sets auf dieser Website ist unverbindlich und stellt kein rechtlich bindendes Angebot dar. Mit dem Absenden einer Anfrage oder Vorbestellung per E-Mail geben Sie noch keine verbindliche Bestellung mit Zahlungspflicht ab. Ein Kaufvertrag über eine E-Mail-Anfrage kommt erst zustande, wenn wir Ihre Bestellung per E-Mail ausdrücklich bestätigen. Das 6er-Set kann über den hinterlegten Stripe-Zahlungslink direkt gekauft werden; die Zahlung erfolgt auf der Stripe-Checkout-Seite.</p>
     <h3>4. Preise und Zahlung</h3>
     <p>Alle Set-Preise sind Endpreise und enthalten die gesetzliche Mehrwertsteuer von 19&nbsp;%:</p>
     <ul>
@@ -841,7 +849,7 @@
       <li>12er-Set (Bestseller): 49,90&nbsp;€</li>
       <li>18er-Set (Familien-Set): 69,90&nbsp;€</li>
     </ul>
-    <p>Die Zahlungsart wird in der Auftragsbestätigung mitgeteilt. Versandkosten, soweit sie anfallen, werden vor Vertragsschluss ausgewiesen.</p>
+    <p>Beim Direktkauf des 6er-Sets erfolgt die Zahlung über Stripe. Für Sets ohne Zahlungslink wird die Zahlungsart in der Auftragsbestätigung mitgeteilt. Versandkosten, soweit sie anfallen, werden vor Vertragsschluss ausgewiesen.</p>
     <h3>5. Lieferung</h3>
     <p>Die Lieferung erfolgt innerhalb Deutschlands und der EU in der Regel innerhalb von 2–5 Werktagen nach Auftragsbestätigung und Zahlungseingang, sofern nichts anderes vereinbart ist. Beim 12er-Set und 18er-Set ist der Versand innerhalb Deutschlands kostenlos.</p>
     <h3>6. Widerrufsrecht</h3>
@@ -856,24 +864,35 @@
 
   <script>
     (function () {
+      var STRIPE_LINKS = { set6: "https://buy.stripe.com/fZu6oA0Kc94z5xP29keAg00", set12: "", set18: "" };
+
       var sets = {
         starter: {
           label: "6er-Set (Starter)",
           price: "29,90 €",
           detail: "2× M 50×70 cm, 2× L 60×80 cm, 2× XL 80×100 cm",
-          shipping: "Versandkosten werden in der Anfrage bestätigt"
+          shipping: "Versandkosten werden vor dem Kauf bestätigt",
+          stripeKey: "set6",
+          buyLabel: "Jetzt kaufen – 29,90 €",
+          inquiryLabel: "Jetzt anfragen / Vorbestellen"
         },
         bestseller: {
           label: "12er-Set (Bestseller)",
           price: "49,90 €",
           detail: "4× M, 4× L, 4× XL",
-          shipping: "kostenloser Versand in DE"
+          shipping: "kostenloser Versand in DE",
+          stripeKey: "set12",
+          buyLabel: "Jetzt kaufen – 49,90 €",
+          inquiryLabel: "Jetzt anfragen / Vorbestellen"
         },
         familie: {
           label: "18er-Set (Familien-Set)",
           price: "69,90 €",
           detail: "6× M, 6× L, 6× XL",
-          shipping: "kostenloser Versand in DE"
+          shipping: "kostenloser Versand in DE",
+          stripeKey: "set18",
+          buyLabel: "Jetzt kaufen – 69,90 €",
+          inquiryLabel: "Jetzt anfragen / Vorbestellen"
         }
       };
 
@@ -884,6 +903,38 @@
       var note = document.getElementById("selected-note");
       var errorEl = document.getElementById("inquiry-error");
       var successEl = document.getElementById("inquiry-success");
+
+      function stripeUrlFor(setId) {
+        var key = sets[setId] && sets[setId].stripeKey;
+        return key ? String(STRIPE_LINKS[key] || "").trim() : "";
+      }
+
+      function applyCheckoutLink(el, setId, compact) {
+        var s = sets[setId];
+        var url = stripeUrlFor(setId);
+        if (!s || !el) return;
+        if (url) {
+          el.setAttribute("href", url);
+          el.setAttribute("target", "_blank");
+          el.setAttribute("rel", "noopener noreferrer");
+          el.textContent = compact ? "Jetzt kaufen" : s.buyLabel;
+        } else {
+          el.setAttribute("href", "#anfrage");
+          el.removeAttribute("target");
+          el.removeAttribute("rel");
+          el.textContent = compact ? "Jetzt anfragen" : s.inquiryLabel;
+        }
+      }
+
+      function refreshCheckoutCtas() {
+        document.querySelectorAll("[data-set-cta]").forEach(function (el) {
+          applyCheckoutLink(el, el.getAttribute("data-set-cta"), false);
+        });
+        document.querySelectorAll("[data-checkout-cta]").forEach(function (el) {
+          var compact = el.closest(".mobile-cta") || el.closest("header");
+          applyCheckoutLink(el, selected, Boolean(compact));
+        });
+      }
 
       function updateSelection(id) {
         selected = id;
@@ -896,10 +947,12 @@
         setSelect.value = id;
         var s = sets[id];
         note.textContent = "Ausgewählt: " + s.label + " – " + s.price + " inkl. 19 % MwSt., " + s.shipping + ".";
+        refreshCheckoutCtas();
       }
 
       document.querySelectorAll(".price-card").forEach(function (card) {
-        card.addEventListener("click", function () {
+        card.addEventListener("click", function (event) {
+          if (event.target.closest("[data-set-cta]")) return;
           updateSelection(card.getAttribute("data-set"));
         });
       });
@@ -916,9 +969,17 @@
         if (typeof inquiry.showModal === "function") inquiry.showModal();
       }
 
-      document.querySelectorAll("[data-open-inquiry]").forEach(function (btn) {
-        btn.addEventListener("click", openInquiry);
+      document.addEventListener("click", function (event) {
+        var cta = event.target.closest("[data-set-cta], [data-checkout-cta]");
+        if (!cta) return;
+        var setId = cta.getAttribute("data-set-cta") || selected;
+        updateSelection(setId);
+        if (stripeUrlFor(setId)) return;
+        event.preventDefault();
+        openInquiry();
       });
+
+      refreshCheckoutCtas();
 
       document.querySelectorAll("[data-close-dialog]").forEach(function (btn) {
         btn.addEventListener("click", function () {
