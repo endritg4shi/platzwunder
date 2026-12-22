@@ -404,6 +404,7 @@
       font-size: 0.92rem;
     }
     .success.show { display: block; }
+    .success.show ~ .mailto-fallback { display: none; }
 
     .mobile-cta {
       position: sticky;
@@ -741,7 +742,7 @@
       <p class="error" id="inquiry-error" role="alert"></p>
       <p class="success" id="inquiry-success" role="status"></p>
       <button class="btn btn-primary" type="submit" style="width:100%">Anfrage per E-Mail senden</button>
-      <p class="hint" style="margin-top:10px">Falls sich kein E-Mail-Programm öffnet, schreiben Sie direkt an <a href="mailto:egashi40@mail.grokbot.com">egashi40@mail.grokbot.com</a>.</p>
+      <p class="hint mailto-fallback" style="margin-top:10px">Falls sich kein E-Mail-Programm öffnet, schreiben Sie direkt an <a href="mailto:egashi40@mail.grokbot.com">egashi40@mail.grokbot.com</a>.</p>
     </form>
   </dialog>
 
