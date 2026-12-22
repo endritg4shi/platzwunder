@@ -436,6 +436,14 @@
     @media (max-width: 759px) {
       .nav .btn { display: none; }
       body { padding-bottom: 8px; }
+      dialog { width: min(560px, calc(100% - 16px)); max-height: calc(100dvh - 16px); }
+      .dialog-body { padding: 14px 16px 14px; max-height: calc(100dvh - 16px); }
+      .dialog-head { margin-bottom: 8px; }
+      .dialog-head h2 { font-size: 1.28rem; }
+      .field { margin-bottom: 8px; }
+      .field input, .field textarea, .field select { padding: 9px 11px; }
+      .check { margin-bottom: 8px; }
+      .hint { margin-bottom: 8px; }
     }
   </style>
 </head>
@@ -976,7 +984,6 @@
         errorEl.textContent = "";
         successEl.textContent = "Ihr E-Mail-Programm sollte sich jetzt mit der Anfrage an egashi40@mail.grokbot.com öffnen. Bitte senden Sie die Nachricht dort ab.";
         successEl.classList.add("show");
-        successEl.scrollIntoView({ block: "nearest" });
 
         window.location.href = "mailto:egashi40@mail.grokbot.com?subject=" +
           encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
