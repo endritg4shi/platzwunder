@@ -1047,7 +1047,7 @@
         <div class="section-head reveal">
           <p class="eyebrow">Sets</p>
           <h2>Drei Formate. Klare Preise.</h2>
-          <p>Alle Preise inklusive 19&nbsp;% MwSt. Das 6er-Set ist direkt über Stripe erhältlich. Für das 12er- und 18er-Set öffnet sich eine Reservierung, bis der jeweilige Zahlungslink hinterlegt ist.</p>
+          <p>Alle Preise inklusive 19&nbsp;% MwSt. Alle drei Sets sind direkt über Stripe erhältlich.</p>
         </div>
         <div class="price-grid" role="group" aria-label="Set-Auswahl">
           <div class="tilt-wrap">
@@ -1072,10 +1072,11 @@
               <p class="vat">4× M · 4× L · 4× XL</p>
               <ul class="set-contents">
                 <li>Ausgewogene Größenmischung</li>
+                <li>Direktkauf über Stripe</li>
                 <li>Kostenloser Versand in DE</li>
               </ul>
               <span class="pick">Ausgewählt</span>
-              <a class="btn btn-primary set-cta" data-set-cta="bestseller" href="#anfrage">Jetzt reservieren</a>
+              <a class="btn btn-primary set-cta" data-set-cta="bestseller" href="https://buy.stripe.com/5kQ5kw0KceoTaS97tEeAg01" target="_blank" rel="noopener noreferrer">Jetzt kaufen – 49,90&nbsp;€</a>
             </article>
           </div>
           <div class="tilt-wrap">
@@ -1086,10 +1087,11 @@
               <p class="vat">6× M · 6× L · 6× XL</p>
               <ul class="set-contents">
                 <li>Für Haushalt und Saisonwechsel</li>
+                <li>Direktkauf über Stripe</li>
                 <li>Kostenloser Versand in DE</li>
               </ul>
               <span class="pick">Set auswählen</span>
-              <a class="btn btn-primary set-cta" data-set-cta="familie" href="#anfrage">Jetzt reservieren</a>
+              <a class="btn btn-primary set-cta" data-set-cta="familie" href="https://buy.stripe.com/14AbIUgJa4Oj8K1cNYeAg02" target="_blank" rel="noopener noreferrer">Jetzt kaufen – 69,90&nbsp;€</a>
             </article>
           </div>
         </div>
@@ -1102,7 +1104,7 @@
         <div class="section-head reveal">
           <p class="eyebrow">Service</p>
           <h2>Versand, Rückgabe, Kontakt</h2>
-          <p>Klare Angaben, bevor Sie kaufen oder reservieren.</p>
+          <p>Klare Angaben, bevor Sie kaufen.</p>
         </div>
         <div class="ship-grid">
           <article class="card reveal">
@@ -1115,7 +1117,7 @@
           </article>
           <article class="card reveal">
             <h3>Kundenservice</h3>
-            <p>Fragen zu Sets, Lieferung oder Rückgabe: <a href="mailto:egashi40@mail.grokbot.com">egashi40@mail.grokbot.com</a>.</p>
+            <p>Fragen zu Sets, Lieferung oder Rückgabe: <a href="mailto:egashi40@mail.grokbot.com">egashi40@mail.grokbot.com</a>. <button type="button" class="btn btn-ghost" data-open-inquiry style="margin-top:12px">Jetzt anfragen</button></p>
           </article>
         </div>
       </div>
@@ -1138,7 +1140,7 @@
           </details>
           <details class="faq reveal">
             <summary>Wie bestelle ich?</summary>
-            <p>Das 6er-Set kaufen Sie über den Stripe-Zahlungslink. Für das 12er- und 18er-Set öffnet sich eine Reservierung per E-Mail an den Kundenservice, solange kein Zahlungslink hinterlegt ist.</p>
+            <p>Alle drei Sets kaufen Sie direkt über den jeweiligen Stripe-Zahlungslink. Fragen vor dem Kauf können Sie über „Jetzt anfragen“ oder per E-Mail an den Kundenservice stellen.</p>
           </details>
           <details class="faq reveal">
             <summary>Sind die Preise Endpreise?</summary>
@@ -1178,8 +1180,8 @@
     <form class="dialog-body" id="inquiry-form" method="dialog" novalidate>
       <div class="dialog-head">
         <div>
-          <h2 id="inquiry-title">Reservierung / Direktbestellung</h2>
-          <p class="hint">Ihre Nachricht öffnet eine E-Mail an <a href="mailto:egashi40@mail.grokbot.com">egashi40@mail.grokbot.com</a>. Das 6er-Set können Sie alternativ direkt über Stripe kaufen.</p>
+          <h2 id="inquiry-title">Fragen vor dem Kauf</h2>
+          <p class="hint">Ihre Nachricht öffnet eine E-Mail an <a href="mailto:egashi40@mail.grokbot.com">egashi40@mail.grokbot.com</a>. Alle drei Sets können Sie direkt über Stripe kaufen.</p>
         </div>
         <button class="icon-close" type="button" data-close-dialog aria-label="Schließen">×</button>
       </div>
@@ -1320,7 +1322,7 @@
 
   <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js" defer></script>
   <script>
-    const STRIPE_LINKS = { set6: "https://buy.stripe.com/fZu6oA0Kc94z5xP29keAg00", set12: "", set18: "" };
+    const STRIPE_LINKS = { set6: "https://buy.stripe.com/fZu6oA0Kc94z5xP29keAg00", set12: "https://buy.stripe.com/5kQ5kw0KceoTaS97tEeAg01", set18: "https://buy.stripe.com/14AbIUgJa4Oj8K1cNYeAg02" };
 
     (function () {
       var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -1332,7 +1334,7 @@
           shipping: "Versandkosten werden vor dem Kauf bestätigt",
           stripeKey: "set6",
           buyLabel: "Jetzt kaufen – 29,90 €",
-          inquiryLabel: "Jetzt reservieren"
+          inquiryLabel: "Jetzt anfragen"
         },
         bestseller: {
           label: "12er-Set (Bestseller)",
@@ -1341,7 +1343,7 @@
           shipping: "kostenloser Versand in DE",
           stripeKey: "set12",
           buyLabel: "Jetzt kaufen – 49,90 €",
-          inquiryLabel: "Jetzt reservieren"
+          inquiryLabel: "Jetzt anfragen"
         },
         familie: {
           label: "18er-Set (Familien-Set)",
@@ -1350,7 +1352,7 @@
           shipping: "kostenloser Versand in DE",
           stripeKey: "set18",
           buyLabel: "Jetzt kaufen – 69,90 €",
-          inquiryLabel: "Jetzt reservieren"
+          inquiryLabel: "Jetzt anfragen"
         }
       };
 
@@ -1428,6 +1430,12 @@
       }
 
       document.addEventListener("click", function (event) {
+        var inquiryTrigger = event.target.closest("[data-open-inquiry]");
+        if (inquiryTrigger) {
+          event.preventDefault();
+          openInquiry();
+          return;
+        }
         var cta = event.target.closest("[data-set-cta], [data-checkout-cta]");
         if (!cta) return;
         var setId = cta.getAttribute("data-set-cta") || selected;
@@ -1483,11 +1491,11 @@
           return;
         }
 
-        var subject = "PlatzWunder Reservierung: " + s.label;
+        var subject = "PlatzWunder Anfrage: " + s.label;
         var body = [
           "Guten Tag,",
           "",
-          "ich möchte folgendes Set reservieren / bestellen:",
+          "ich habe eine Frage zu folgendem Set:",
           s.label + " – " + s.price + " inkl. 19 % MwSt.",
           "Inhalt: " + s.detail,
           "Versand: " + s.shipping,
