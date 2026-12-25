@@ -3,6 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- TikTok Pixel Code Start -->
+  <script>
+    !function (w, d, t) {
+      w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
+      ;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+
+      ttq.load('DCN2AFJC77U8HS87TFB0');
+      ttq.page();
+      ttq.track('ViewContent', {
+        contents: [{
+          content_id: 'platzwunder-sets',
+          content_type: 'product',
+          content_name: 'PlatzWunder Vakuumbeutel Sets'
+        }],
+        value: 49.90,
+        currency: 'EUR'
+      });
+    }(window, document, 'ttq');
+  </script>
+  <!-- TikTok Pixel Code End -->
   <title>PlatzWunder – 3D-Vakuumbeutel ohne Pumpe</title>
   <meta name="description" content="PlatzWunder No-Pump 3D Vakuum-Kompressionsbeutel: bis zu 80 % weniger Volumen, ohne Pumpe. Sets für Deutschland und DACH. Endpreise gem. § 19 UStG.">
   <meta name="theme-color" content="#07080B">
@@ -1262,7 +1282,7 @@
   <template id="tpl-datenschutz">
     <p>Verantwortlicher (gem. DSGVO): Endrit Gashi – PlatzWunder, Plattnerstr. 2, 81543 München, Deutschland, E-Mail: <a href="mailto:egashi40@mail.grokbot.com">egashi40@mail.grokbot.com</a></p>
     <h3>1. Überblick</h3>
-    <p>Wir verarbeiten personenbezogene Daten nur, soweit dies für den Betrieb dieser Website und die Bearbeitung Ihrer Anfrage erforderlich ist. Es werden keine Analyse- oder Werbe-Cookies gesetzt.</p>
+    <p>Wir verarbeiten personenbezogene Daten nur, soweit dies für den Betrieb dieser Website und die Bearbeitung Ihrer Anfrage erforderlich ist.</p>
     <h3>2. Hosting</h3>
     <p>Diese Website wird über GitHub Pages bereitgestellt. GitHub Pages ist der Hostinganbieter. Beim Aufruf können technisch notwendige Server-Logdaten (z.&nbsp;B. IP-Adresse, Zeitpunkt, aufgerufene Seite, User-Agent) durch den Hostinganbieter verarbeitet werden. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO.</p>
     <h3>3. Schriftarten und 3D-Bibliothek</h3>
@@ -1270,6 +1290,8 @@
     <h3>4. Kontakt per E-Mail und Stripe</h3>
     <p>Wenn Sie uns per E-Mail oder über das Anfrageformular kontaktieren, verarbeiten wir Name, E-Mail-Adresse, gewähltes Set und Nachrichteninhalt zur Bearbeitung der Anfrage. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO. Das Formular öffnet Ihr lokales E-Mail-Programm.</p>
     <p>Beim Kauf über einen Stripe-Zahlungslink werden Sie zu Stripe weitergeleitet. Stripe ist der Zahlungsdienstleister. Die Zahlungsabwicklung erfolgt durch Stripe nach dessen Datenschutzhinweisen.</p>
+    <h3>Tracking und Werbung</h3>
+    <p>Zur Messung von Seitenaufrufen und Kaufinteresse nutzen wir das TikTok Pixel von TikTok Technology Limited, Ireland. Dabei können Informationen zu Ihrem Besuch (aufgerufene Seite, angesehene Sets und Beginn eines Checkouts) an TikTok übermittelt werden und Cookies gesetzt werden. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO.</p>
     <h3>5. Speicherdauer</h3>
     <p>Anfragedaten speichern wir, solange dies zur Bearbeitung und für gesetzliche Aufbewahrungspflichten erforderlich ist.</p>
     <h3>6. Ihre Rechte</h3>
@@ -1339,6 +1361,39 @@
   <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js" defer></script>
   <script>
     const STRIPE_LINKS = { set6: "https://buy.stripe.com/fZu6oA0Kc94z5xP29keAg00", set12: "https://buy.stripe.com/5kQ5kw0KceoTaS97tEeAg01", set18: "https://buy.stripe.com/14AbIUgJa4Oj8K1cNYeAg02" };
+    const TIKTOK_CHECKOUT = {
+      set6: { setId: "set6", setName: "PlatzWunder 6er-Set", price: 29.90 },
+      set12: { setId: "set12", setName: "PlatzWunder 12er-Set", price: 49.90 },
+      set18: { setId: "set18", setName: "PlatzWunder 18er-Set", price: 69.90 }
+    };
+
+    function trackInitiateCheckout(setKey) {
+      var meta = TIKTOK_CHECKOUT[setKey];
+      if (!meta) return;
+      try {
+        if (window.ttq && typeof window.ttq.track === "function") {
+          window.ttq.track("InitiateCheckout", {
+            contents: [{
+              content_id: meta.setId,
+              content_type: "product",
+              content_name: meta.setName,
+              quantity: 1,
+              price: meta.price
+            }],
+            value: meta.price,
+            currency: "EUR"
+          });
+        }
+      } catch (err) {}
+    }
+
+    function stripeKeyFromUrl(url) {
+      var href = String(url || "");
+      if (href.indexOf(STRIPE_LINKS.set6) !== -1) return "set6";
+      if (href.indexOf(STRIPE_LINKS.set12) !== -1) return "set12";
+      if (href.indexOf(STRIPE_LINKS.set18) !== -1) return "set18";
+      return "";
+    }
 
     (function () {
       var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -1451,6 +1506,11 @@
           event.preventDefault();
           openInquiry();
           return;
+        }
+        var stripeLink = event.target.closest('a[href*="buy.stripe.com"]');
+        if (stripeLink) {
+          var stripeKey = stripeKeyFromUrl(stripeLink.getAttribute("href"));
+          if (stripeKey) trackInitiateCheckout(stripeKey);
         }
         var cta = event.target.closest("[data-set-cta], [data-checkout-cta]");
         if (!cta) return;
